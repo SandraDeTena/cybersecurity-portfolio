@@ -110,7 +110,34 @@ Definir permisos específicos adicionales para usuarios y grupos.
 
 ## 📸 06 · Lab Evidence
 
-Las evidencias se incorporarán conforme se realicen las comprobaciones del laboratorio.
+---
+
+## 📸 Evidencias del laboratorio
+
+### 01 · Preparación del entorno virtual
+
+Creación de la instantánea `A19-antes` en VirtualBox antes
+de realizar modificaciones en el servidor Debian.
+
+Esta medida permite recuperar el estado anterior del sistema
+en caso de error durante la práctica.
+
+![Preparación del laboratorio](./evidencias/A19-Evidencia%2001.png)
+
+### 02 · Conexión SSH y verificación de identidad
+
+Acceso remoto al servidor Debian y comprobación del usuario
+autenticado y del nombre del equipo.
+
+| Comando | Resultado | Finalidad |
+|---|---|---|
+| `whoami` | `tecnico` | Identificar al usuario actual |
+| `hostname` | `srv-fisios` | Identificar el servidor |
+
+![Verificación SSH](./evidencias/A-19_02-conexion-ssh-servidor.png)
+
+---
+
 
 ## 💻 07 · Commands & Technical Notes
 
