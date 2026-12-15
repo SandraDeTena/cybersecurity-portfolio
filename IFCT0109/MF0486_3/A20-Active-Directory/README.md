@@ -368,51 +368,164 @@ Se propone revisar los permisos específicos de las nóminas aplicando el princi
 
 ---
 
+
 ## 📸 06 · Lab Evidence
 
 <div align="center">
 
 ![Evidence](https://img.shields.io/badge/LAB-TECHNICAL_EVIDENCE-8B5CF6?style=for-the-badge)
 ![Verification](https://img.shields.io/badge/SECURITY-VERIFICATION-00B8FF?style=for-the-badge)
+![Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-FF7139?style=for-the-badge)
 
 </div>
 
-Las evidencias documentan las configuraciones realizadas y las comprobaciones de seguridad del laboratorio.
+Evidencias técnicas obtenidas durante la configuración y securización del dominio fisios.internal.
 
-### 👥 Identity Management
+### 👥 6.1 · Identity & Access Management
 
-| Evidence | Description |
-|:---|:---|
-| Organizational Units | Organización del dominio |
-| Security Groups | Creación de grupos |
-| Group Membership | Verificación de usuarios y grupos |
+<details>
+<summary><b>🟠 Evidence 01 · Organizational Units</b></summary>
 
-### 🔑 Group Policy & Password Security
+<br>
 
-| Evidence | Description |
-|:---|:---|
-| Group Policy Management | Administración de políticas |
-| Default Domain Policy | Política general del dominio |
-| Password Policy | Requisitos de contraseñas |
-| Account Lockout Policy | Configuración del bloqueo |
-| Password Rejection | Rechazo de contraseña insegura |
+![Creación de unidades organizativas](evidencias/A20_01-creacion-unidades-organizativas.png)
 
-### 🔒 Authentication & Account Lockout
+**Actividad:** creación de unidades organizativas mediante PowerShell.
 
-| Evidence | Description |
-|:---|:---|
-| Failed Authentication | Intentos incorrectos de autenticación |
-| System Error 1909 | Bloqueo de cuenta |
-| Active Directory Status | Verificación de LockedOut |
-| Failed Password Counter | Comprobación de badPwdCount |
+**Objetivo:** estructurar Active Directory según los departamentos de la clínica.
 
-### 📂 NTFS Permissions
+**Security concept:** Identity Management.
 
-Las evidencias de auditoría, configuración y verificación de permisos se incorporarán conforme avance la práctica.
+</details>
 
-> Las capturas se almacenarán en el directorio de evidencias del laboratorio. No se publican credenciales ni datos personales reales.
+<details>
+<summary><b>🟣 Evidence 02 · Security Groups</b></summary>
+
+<br>
+
+![Creación de grupos de seguridad](evidencias/A20_02-creacion-grupos-seguridad.png)
+
+**Actividad:** creación de grupos de seguridad departamentales.
+
+**Objetivo:** facilitar la administración centralizada de permisos.
+
+**Security concept:** Role-Based Access Control — RBAC.
+
+</details>
+
+<details>
+<summary><b>🩷 Evidence 03 · Group Membership Assignment</b></summary>
+
+<br>
+
+![Asignación de usuarios a grupos](evidencias/A20_03-asignacion-usuarios-grupos.png)
+
+**Actividad:** asignación de usuarios a sus correspondientes grupos de seguridad.
+
+**Objetivo:** conceder permisos según las responsabilidades de cada trabajador.
+
+**Security concept:** Least Privilege.
+
+</details>
+
+<details>
+<summary><b>🔵 Evidence 04 · Group Membership Verification</b></summary>
+
+<br>
+
+![Verificación de pertenencia a grupos](evidencias/A20_04-verificacion-pertenencia-grupos.png)
+
+**Actividad:** comprobación de los miembros de los grupos mediante PowerShell.
+
+**Resultado:** verificación de la pertenencia de los usuarios a sus correspondientes departamentos.
+
+**Security concept:** Access Control Verification.
+
+</details>
 
 ---
+
+### 🔑 6.2 · Group Policy & Password Security
+
+| Evidence | Technical Activity |
+|:---:|:---|
+| 05 | Auditoría inicial de la política de contraseñas |
+| 06 | Configuración de la política de contraseñas |
+| 07 | Configuración del bloqueo de cuentas |
+| 08 | Verificación de la política de seguridad del dominio |
+
+<details>
+<summary><b>🔒 Evidence 07 · Account Lockout Policy</b></summary>
+
+<br>
+
+![Configuración del bloqueo de cuentas](evidencias/A20_07-configuracion-bloqueo-cuentas.png)
+
+**Actividad:** configuración de la política de bloqueo de cuentas mediante Default Domain Policy.
+
+| Security Setting | Value |
+|:---|:---:|
+| Account lockout threshold | 5 attempts |
+| Account lockout duration | 10 minutes |
+| Reset account lockout counter | 10 minutes |
+| Administrator account lockout | Enabled |
+
+**Objetivo:** limitar los intentos repetidos de autenticación.
+
+**Security concept:** Brute Force Protection.
+
+</details>
+
+---
+
+### 🛡️ 6.3 · Authentication & Account Lockout
+
+| Evidence | Technical Activity |
+|:---:|:---|
+| 10 | Verificación del rechazo de contraseña insegura |
+| 13 | Verificación del bloqueo de la cuenta de Pablo |
+| 14 | Verificación del estado de desbloqueo |
+
+### Authentication Test Results
+
+| Attempt | System Result |
+|:---:|:---|
+| 01 | Error 86 — Incorrect password |
+| 02 | Error 86 — Incorrect password |
+| 03 | Error 86 — Incorrect password |
+| 04 | Error 86 — Incorrect password |
+| 05 | Error 86 — Incorrect password |
+| 06 | Error 1909 — Account locked |
+
+| Active Directory Property | Observed Value |
+|:---|:---:|
+| LockedOut | True |
+| badPwdCount | 5 |
+
+**Security result:** verificación del funcionamiento de la política de bloqueo de cuentas.
+
+---
+
+### 📂 6.4 · NTFS Access Control
+
+![Status](https://img.shields.io/badge/STATUS-PENDING_EVIDENCE-FF7139?style=flat-square)
+
+Las evidencias correspondientes a la auditoría, configuración y verificación de permisos NTFS se incorporarán conforme avance el laboratorio.
+
+---
+
+### 📁 Evidence Repository
+
+<div align="center">
+
+[![Evidence Directory](https://img.shields.io/badge/EXPLORE-LAB_EVIDENCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](./evidencias/)
+
+</div>
+
+> Todas las evidencias pertenecen a un entorno virtualizado y controlado con datos ficticios. No se publican credenciales válidas ni información personal real.
+
+---
+
 
 ## 💻 07 · Commands & Technical Notes
 
