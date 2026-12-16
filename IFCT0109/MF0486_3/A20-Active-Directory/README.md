@@ -1,28 +1,26 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=220&section=header&text=Active%20Directory%20Security&fontSize=35&fontColor=F1F5F9&animation=fadeIn&fontAlignY=35&desc=A20%20%7C%20Cybersecurity%20Lab&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=230&section=header&text=Active%20Directory%20Security&fontSize=35&fontColor=F1F5F9&animation=fadeIn&fontAlignY=35&desc=A20%20%7C%20Identity%20%26%20Access%20Management&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=00B8FF&center=true&vCenter=true&width=600&lines=Identity+%26+Access+Management;Active+Directory+%7C+Group+Policy;Password+Security+%7C+Account+Lockout;NTFS+Permissions+%7C+Least+Privilege" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=00B8FF&center=true&vCenter=true&width=650&lines=Active+Directory+%7C+Windows+Server;Identity+%26+Access+Management;Group+Policy+%7C+Password+Security;NTFS+Permissions+%7C+Least+Privilege;Privileged+Access+Management+%7C+PAM"/>
 
 <br>
 
 ![IFCT0109](https://img.shields.io/badge/IFCT0109-Seguridad_Informática-FF7139?style=for-the-badge)
-![MF0486](https://img.shields.io/badge/MF0486__3-Seguridad-FF408D?style=for-the-badge)
+![MF0486](https://img.shields.io/badge/MODULE-MF0486__3-FF408D?style=for-the-badge)
 ![A20](https://img.shields.io/badge/LAB-A20-8B5CF6?style=for-the-badge)
 
-![Windows Server](https://img.shields.io/badge/Windows_Server-00B8FF?style=for-the-badge)
-![Active Directory](https://img.shields.io/badge/Active_Directory-FF408D?style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-8B5CF6?style=for-the-badge)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-FF7139?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-FF7139?style=flat-square)
-![Environment](https://img.shields.io/badge/ENVIRONMENT-CONTROLLED_LAB-8B5CF6?style=flat-square)
-![Security](https://img.shields.io/badge/FOCUS-DEFENSIVE_SECURITY-00B8FF?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-2EA043?style=flat-square)
+![Scope](https://img.shields.io/badge/CLASS_SCOPE-01--04-8B5CF6?style=flat-square)
+![Evidence](https://img.shields.io/badge/TECHNICAL_EVIDENCE-47-00B8FF?style=flat-square)
+![Environment](https://img.shields.io/badge/ENVIRONMENT-CONTROLLED_LAB-FF7139?style=flat-square)
 
 **Sandra De Tena Gómez**
 
 *Cybersecurity Portfolio · Hands-on Learning*
+
+[![Portfolio](https://img.shields.io/badge/CYBERSECURITY_PORTFOLIO-0B1120?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SandraDeTena/cybersecurity-portfolio)
+[![Evidence Repository](https://img.shields.io/badge/EXPLORE_ALL_EVIDENCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](./evidencias/)
 
 </div>
 
@@ -30,306 +28,452 @@
 
 ## 🎯 01 · Lab Overview
 
-> Identity management is the foundation of secure access.
+> **From excessive access to controlled identities.**
+>
+> De los accesos excesivos a una gestión segura de identidades.
 
-Práctica de administración de identidades, políticas de seguridad y control de acceso mediante Active Directory en Windows Server.
+Laboratorio práctico de administración, auditoría y securización de identidades mediante Active Directory en Windows Server, desarrollado dentro del certificado profesional IFCT0109 de Seguridad Informática.
 
-El laboratorio reproduce la infraestructura informática de una clínica de fisioterapia, donde se identifican y analizan problemas relacionados con contraseñas débiles, permisos excesivos y accesos no autorizados a información confidencial.
+El escenario reproduce la infraestructura informática de Fisios, una clínica ficticia de fisioterapia que presenta diferentes problemas de seguridad relacionados con sus usuarios, contraseñas y permisos de acceso.
 
-Esta actividad continúa el trabajo desarrollado en A19, trasladando los conceptos de usuarios, grupos y permisos de Linux a un entorno Windows.
+El objetivo consiste en reducir los riesgos mediante la aplicación de políticas de seguridad, la administración centralizada de identidades y la comprobación de los permisos efectivos.
 
-### 🔎 Security Challenges
-
-- Contraseñas insuficientemente robustas.
-- Intentos repetidos de autenticación.
-- Permisos excesivos sobre carpetas compartidas.
-- Acceso indebido a información confidencial.
-- Riesgos derivados de la herencia de permisos.
-- Necesidad de administrar las identidades de forma centralizada.
-
----
-
-## 🛡️ 02 · Security Objectives
-
-| Security Domain | Objective |
-|:---|:---|
-| 👤 Identity Management | Administración centralizada de identidades |
-| 🏢 Active Directory | Organización de usuarios y grupos |
-| ⚙️ Group Policy | Aplicación de políticas de seguridad |
-| 🔑 Password Security | Protección de credenciales |
-| 🔒 Account Lockout | Limitación de intentos fallidos |
-| 📂 NTFS Permissions | Control de acceso a recursos |
-| 🛡️ Least Privilege | Reducción de privilegios innecesarios |
-| 📋 Data Classification | Clasificación de información |
-| 🔍 Security Verification | Validación de las medidas aplicadas |
-
----
-
-## 🖥️ 03 · Lab Environment
+Esta documentación comprende los apartados 1 al 4 realizados durante las sesiones de clase.
 
 <div align="center">
 
-![Server](https://img.shields.io/badge/SERVER-DC--FISIOS-8B5CF6?style=for-the-badge)
-![Domain](https://img.shields.io/badge/DOMAIN-FISIOS.INTERNAL-00B8FF?style=for-the-badge)
+| 👥 Identity | 🔑 Authentication | 🔒 Authorization | 🛡️ Privileged Access |
+|:---:|:---:|:---:|:---:|
+| Usuarios | Contraseñas | Permisos | Administración |
+| IAM | GPO | RBAC & ACL | PAM |
 
 </div>
 
-| Elemento | Configuración |
-|:---|:---|
-| Máquina virtual | V3 |
-| Sistema operativo | Windows Server |
-| Servidor | dc-fisios |
-| Dominio | fisios.internal |
-| NetBIOS | FISIOS |
-| Servicio | Active Directory Domain Services |
-| Administración | PowerShell y herramientas gráficas |
-| Virtualización | VirtualBox |
+---
 
-### 🏗️ Active Directory Architecture
+## 🖥️ 02 · Technologies & Lab Environment
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="65" height="65" alt="Windows"/>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="65" height="65" alt="PowerShell"/>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/virtualbox/8B5CF6" width="65" height="65" alt="VirtualBox"/>
+
+<br><br>
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-00B8FF?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-FF408D?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-8B5CF6?style=for-the-badge)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-FF7139?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+![NTFS](https://img.shields.io/badge/File_System-NTFS-00B8FF?style=flat-square)
+![SMB](https://img.shields.io/badge/File_Sharing-SMB-FF7139?style=flat-square)
+![GPO](https://img.shields.io/badge/Group_Policy-GPO-FF408D?style=flat-square)
+![ACL](https://img.shields.io/badge/Access_Control-ACL-8B5CF6?style=flat-square)
+
+| Component | Configuration |
+|:---:|:---:|
+| Virtual Machine | V3 |
+| Operating System | Windows Server |
+| Server | dc-fisios |
+| DNS Domain | fisios.internal |
+| NetBIOS Domain | FISIOS |
+| Directory Service | Active Directory Domain Services |
+| File System | NTFS |
+| Network Sharing | SMB |
+| Administration | PowerShell |
+| Virtualization | Oracle VirtualBox |
+| Environment | Controlled Security Lab |
+
+</div>
+
+### Infrastructure Architecture
 
 ```text
-                    DC-FISIOS
-                        │
-                 Active Directory
-                        │
-                 fisios.internal
-                        │
-    ┌───────────────────┴───────────────────┐
-    │                                       │
-Organizational Units                  Group Policies
-    │                                       │
-    ├── Direccion                     ├── Password Policy
-    ├── Recepcion                     └── Account Lockout
-    ├── Fisioterapia
-    ├── Administracion
-    ├── Sistemas
-    └── Bajas
+                       ORACLE VIRTUALBOX
+                               │
+                               ▼
+                  ┌────────────────────────┐
+                  │   V3 · WINDOWS SERVER  │
+                  │       DC-FISIOS         │
+                  │    fisios.internal     │
+                  └───────────┬────────────┘
+                              │
+           ┌──────────────────┼──────────────────┐
+           ▼                  ▼                  ▼
+      ACTIVE DIRECTORY    GROUP POLICY        SMB / NTFS
+           │                  │                  │
+       Usuarios          Contraseñas          Carpetas
+       Grupos            Bloqueos             Permisos
+       OU                Políticas            ACL
+           │                  │                  │
+           └──────────────────┼──────────────────┘
+                              ▼
+                   POWERSHELL VERIFICATION
 ```
 
-### 👥 Organizational Structure
+Las pruebas se realizaron en V3 utilizando diferentes identidades del dominio mediante conexiones SMB locales, verificando el comportamiento de los controles de acceso.
 
-| Organizational Unit | Security Group | Members |
-|:---|:---|:---|
+---
+
+## 🛡️ 03 · Security Fundamentals
+
+<div align="center">
+
+![IAM](https://img.shields.io/badge/IAM-Identity_%26_Access_Management-FF7139?style=for-the-badge)
+
+![RBAC](https://img.shields.io/badge/RBAC-Role_Based_Access_Control-FF408D?style=for-the-badge)
+
+![PAM](https://img.shields.io/badge/PAM-Privileged_Access_Management-8B5CF6?style=for-the-badge)
+
+![ACL](https://img.shields.io/badge/ACL-Access_Control_List-00B8FF?style=for-the-badge)
+
+</div>
+
+| Concepto | Aplicación |
+|:---|:---|
+| Active Directory | Administración centralizada de usuarios, equipos y grupos. |
+| OU | Unidad organizativa que permite estructurar el directorio. |
+| GPO | Aplicación centralizada de políticas de configuración y seguridad. |
+| IAM | Gestión del ciclo de vida de las identidades y sus accesos. |
+| RBAC | Asignación de permisos mediante roles y responsabilidades. |
+| PAM | Gestión y protección de identidades privilegiadas. |
+| ACL | Lista de permisos asociados a un recurso. |
+| NTFS | Sistema de archivos con mecanismos de control de acceso. |
+| SMB | Protocolo de acceso a recursos compartidos por red. |
+| Least Privilege | Conceder únicamente los privilegios necesarios. |
+| Need to Know | Acceder exclusivamente a la información requerida. |
+
+### Authentication vs. Authorization
+
+<div align="center">
+
+| 🔑 Authentication | 🔒 Authorization |
+|:---:|:---:|
+| ¿Quién eres? | ¿Qué puedes hacer? |
+| Identidad | Permisos |
+| Credenciales | Grupos y ACL |
+| Verificación del usuario | Verificación de derechos |
+
+</div>
+
+Una autenticación correcta no significa que el usuario esté autorizado para acceder a todos los recursos del sistema.
+
+---
+
+## ⚙️ 04 · Lab Implementation
+
+<div align="center">
+
+| Phase | Activity | Status |
+|:---:|:---|:---:|
+| 01 | Active Directory Organization | ![OK](https://img.shields.io/badge/COMPLETED-2EA043?style=flat-square) |
+| 02 | Password Policy & Lockout | ![OK](https://img.shields.io/badge/VERIFIED-2EA043?style=flat-square) |
+| 03 | NTFS Access Control | ![OK](https://img.shields.io/badge/VERIFIED-2EA043?style=flat-square) |
+| 04 | Identity Lifecycle & PAM | ![OK](https://img.shields.io/badge/COMPLETED-2EA043?style=flat-square) |
+
+</div>
+
+### 🟠 4.1 · Organizational Units & Security Groups
+
+Creación de seis unidades organizativas y cuatro grupos globales de seguridad.
+
+La organización permite administrar las identidades de acuerdo con las funciones de cada departamento.
+
+```text
+fisios.internal
+│
+├── Direccion
+│   └── g-direccion
+│
+├── Recepcion
+│   └── g-recepcion
+│
+├── Fisioterapia
+│   └── g-fisioterapia
+│
+├── Administracion
+│   └── g-administracion
+│
+├── Sistemas
+│   ├── tecnico
+│   └── adm-tecnico
+│
+└── Bajas
+    ├── Carmen
+    └── Recepcion (cuenta compartida)
+```
+
+#### Final Organizational Structure
+
+<div align="center">
+
+| OU | Security Group | Miembros |
+|:---:|:---:|:---|
 | Direccion | g-direccion | Marta |
-| Recepcion | g-recepcion | Lucía, Pablo |
-| Fisioterapia | g-fisioterapia | Jorge, Sara, Andrés, Nuria, Iván, Raquel, Tomás |
-| Administracion | g-administracion | Elena |
-| Sistemas | — | Unidad organizativa |
-| Bajas | — | Unidad organizativa |
+| Recepcion | g-recepcion | Pablo |
+| Fisioterapia | g-fisioterapia | Jorge, Sara, Andrés, Nuria, Iván, Raquel, Tomás, Laura |
+| Administracion | g-administracion | Elena, Lucía |
+| Sistemas | Domain Users / Domain Admins | tecnico / adm-tecnico |
+| Bajas | Cuentas deshabilitadas | Carmen, recepcion |
 
-Los nombres utilizados pertenecen al escenario ficticio del laboratorio.
+<br>
 
----
+<img src="./evidencias/A20_04-verificacion-pertenencia-grupos.png" width="850"/>
 
-## 📚 04 · Security Fundamentals
+*Evidence 04 · Active Directory Group Membership*
 
-### Active Directory — AD
+</div>
 
-Servicio de directorio que permite administrar de forma centralizada usuarios, equipos, grupos y recursos dentro de un dominio.
+> Una OU permite organizar objetos del directorio. Los grupos de seguridad permiten administrar los derechos de acceso asociados a los recursos.
 
-### Organizational Units — OU
+<details>
+<summary><b>💻 PowerShell · Organizational Units & Security Groups</b></summary>
 
-Contenedores que permiten organizar los objetos de Active Directory y facilitar su administración.
+```powershell
+New-ADOrganizationalUnit -Name Recepcion -Path "DC=fisios,DC=internal"
 
-### Group Policy Object — GPO
+New-ADGroup -Name g-recepcion -GroupScope Global -Path "OU=Recepcion,DC=fisios,DC=internal"
 
-Conjunto de configuraciones que permite aplicar políticas de seguridad y administración a los equipos y usuarios correspondientes.
+Add-ADGroupMember g-recepcion -Members lucia,pablo
 
-### Identity & Access Management — IAM
+Get-ADGroupMember g-recepcion | Select-Object Name
 
-| Concept | Description |
-|:---|:---|
-| Identification | Identificar al usuario |
-| Authentication | Comprobar su identidad |
-| Authorization | Determinar los recursos a los que puede acceder |
-| Auditing | Registrar y revisar su actividad |
-
-### Least Privilege
-
-Conceder únicamente los permisos imprescindibles para realizar las funciones asignadas.
-
-### Need to Know
-
-Limitar el acceso a la información que cada persona necesita para desempeñar su trabajo.
-
-### Role-Based Access Control — RBAC
-
-Asignar permisos mediante grupos asociados a las responsabilidades de los usuarios.
-
-### NTFS & Access Control Lists
-
-| Permission | Description |
-|:---:|:---|
-| F | Full Control |
-| M | Modify |
-| RX | Read & Execute |
-| R | Read |
-| W | Write |
-| OI | Object Inherit |
-| CI | Container Inherit |
-| I | Inherited Permission |
-
-### Linux vs. Windows Access Control
-
-| Linux — A19 | Windows — A20 |
-|:---|:---|
-| chmod | icacls |
-| chown | icacls /setowner |
-| getfacl | icacls |
-| setfacl | icacls /grant |
-| ls | dir |
-| rm | del |
-| Linux Groups | Active Directory Groups |
-| ext4 Permissions | NTFS Permissions |
-
----
-
-## ⚙️ 05 · Lab Implementation
-
-### 5.1 · Organizational Units & Security Groups
-
-![Status](https://img.shields.io/badge/STATUS-COMPLETED-2EA043?style=flat-square)
-
-Creación de unidades organizativas, grupos de seguridad y asignación de usuarios según sus funciones dentro de la clínica.
-
-La pertenencia a los grupos se ha comprobado mediante PowerShell.
-
-### 5.2 · Domain Password Policy
-
-![Status](https://img.shields.io/badge/STATUS-COMPLETED-2EA043?style=flat-square)
-
-Configuración de la política de contraseñas mediante Default Domain Policy.
-
-```text
-Group Policy Management
-└── Default Domain Policy
-    └── Computer Configuration
-        └── Policies
-            └── Windows Settings
-                └── Security Settings
-                    └── Account Policies
-                        ├── Password Policy
-                        └── Account Lockout Policy
+Get-ADGroupMember g-fisioterapia | Select-Object Name
 ```
+
+</details>
+
+---
+
+### 🩷 4.2 · Password Policy & Account Lockout
+
+Configuración de la Default Domain Policy con el objetivo de reducir los riesgos asociados a contraseñas débiles e intentos repetidos de autenticación.
+
+<div align="center">
 
 | Security Setting | Configured Value |
 |:---|:---:|
-| Minimum password length | 14 characters |
-| Maximum password age | 0 days |
-| Account lockout threshold | 5 attempts |
-| Account lockout duration | 10 minutes |
-| Reset account lockout counter | 10 minutes |
-| Administrator account lockout | Enabled |
+| Minimum password length | **14 caracteres** |
+| Maximum password age | **0 días** |
+| Account lockout threshold | **5 intentos** |
+| Account lockout duration | **10 minutos** |
+| Reset account lockout counter | **10 minutos** |
+| Administrator account lockout | **Enabled** |
+| Password history | 24 |
+| Password complexity | Enabled |
 
-La configuración pretende reducir el riesgo asociado a contraseñas débiles y ataques de fuerza bruta.
+<br>
 
-La ausencia de caducidad periódica no elimina la necesidad de cambiar las credenciales cuando existe sospecha de compromiso.
+<img src="./evidencias/A20_07-configuracion-bloqueo-cuentas.png" width="850"/>
 
-### 5.3 · Password Policy Enforcement
+*Evidence 07 · Account Lockout Configuration*
 
-![Status](https://img.shields.io/badge/STATUS-VERIFIED-2EA043?style=flat-square)
+</div>
 
-Se ha comprobado que Active Directory rechaza una contraseña que no cumple los requisitos establecidos en la política del dominio.
+La ausencia de caducidad periódica no elimina la necesidad de cambiar las credenciales cuando existe una sospecha de compromiso.
 
-**Result:** Password policy enforcement verified.
-
-### 5.4 · Account Lockout Verification
-
-![Status](https://img.shields.io/badge/STATUS-VERIFIED-2EA043?style=flat-square)
-
-Prueba controlada de autenticación con credenciales incorrectas sobre una cuenta ficticia del laboratorio.
-
-| Attempt | System Result | Interpretation |
-|:---:|:---:|:---|
-| 01 | Error 86 | Incorrect password |
-| 02 | Error 86 | Incorrect password |
-| 03 | Error 86 | Incorrect password |
-| 04 | Error 86 | Incorrect password |
-| 05 | Error 86 | Incorrect password |
-| 06 | Error 1909 | Account locked |
-
-### 🔐 Authentication Security Flow
+#### Authentication Security Flow
 
 ```text
-          Authentication Request
-                    │
-                    ▼
-            Password Validation
-                    │
-             Invalid Password
-                    │
-                    ▼
-           Failed Attempt Counter
-                    │
-              5 Failed Attempts
-                    │
-                    ▼
-              Account Lockout
-                    │
-                    ▼
-       Temporary or Manual Recovery
+                  AUTHENTICATION REQUEST
+                            │
+                            ▼
+                  PASSWORD VALIDATION
+                            │
+              ┌─────────────┴─────────────┐
+              ▼                           ▼
+       VALID PASSWORD              INVALID PASSWORD
+              │                           │
+       Comprobar estado            Failed Attempts
+       de la cuenta                       │
+              │                           ▼
+       Acceso según                 5 Failed Attempts
+       autorización                       │
+                                          ▼
+                                    ACCOUNT LOCKOUT
 ```
 
-### Verification Results
+#### Account Lockout Verification
 
-| Security Test | Result |
-|:---|:---:|
-| Password policy rejection | Verified |
-| Invalid authentication attempts | Verified |
-| Account lockout | Verified |
-| System error 1909 | Verified |
-| LockedOut = True | Verified |
-| badPwdCount = 5 | Verified |
-| LockedOut = False | Observed |
-| Manual unlock and successful access | Pending confirmation |
+<div align="center">
 
-### 5.5 · Information Classification
+| Attempt | System Result | Status |
+|:---:|:---:|:---:|
+| 01 | Error 86 | 🔴 Incorrect password |
+| 02 | Error 86 | 🔴 Incorrect password |
+| 03 | Error 86 | 🔴 Incorrect password |
+| 04 | Error 86 | 🔴 Incorrect password |
+| 05 | Error 86 | 🔴 Incorrect password |
+| 06 | Error 1909 | 🔒 Account locked |
 
-![Status](https://img.shields.io/badge/STATUS-ANALYZED-00B8FF?style=flat-square)
+| Property | Result |
+|:---:|:---:|
+| LockedOut | True |
+| badPwdCount | 5 |
+| Estado posterior | LockedOut = False |
 
-Clasificación de la información según su sensibilidad, presencia de datos personales y necesidad de acceso.
+</div>
 
-| Information | Classification | Personal Data |
+Se verificó el rechazo de contraseñas inseguras y el bloqueo de la identidad después de alcanzar el umbral establecido.
+
+Se observó posteriormente la cuenta desbloqueada, aunque no se acredita de forma independiente el procedimiento de recuperación manual.
+
+<details>
+<summary><b>💻 PowerShell · Domain Password Policy</b></summary>
+
+```powershell
+Get-ADDefaultDomainPasswordPolicy
+
+gpupdate /force
+
+Get-ADUser pablo -Properties LockedOut,badPwdCount |
+Select-Object Name,LockedOut,badPwdCount
+```
+
+Comando de referencia para un desbloqueo administrativo autorizado:
+
+```powershell
+Unlock-ADAccount pablo
+```
+
+</details>
+
+---
+
+### 🟣 4.3 · Information Classification & NTFS Permissions
+
+Clasificación de los activos de información, configuración de permisos departamentales y comprobación de los accesos efectivos.
+
+#### Information Classification
+
+<div align="center">
+
+![Public](https://img.shields.io/badge/PUBLIC-2EA043?style=for-the-badge)
+![Internal](https://img.shields.io/badge/INTERNAL-00B8FF?style=for-the-badge)
+![Confidential](https://img.shields.io/badge/CONFIDENTIAL-FF408D?style=for-the-badge)
+
+| Información | Clasificación | Datos personales |
 |:---|:---:|:---:|
-| Website services and schedules | Public | No |
-| Treatment protocols | Internal | No |
-| Patient appointments | Confidential | Yes |
-| Patient invoices | Confidential | Yes |
-| Payroll documents | Confidential | Yes |
-| Investment plan | Confidential | No |
-| Medical records | Confidential | Yes |
-| Signed consent forms | Confidential | Yes |
+| Horario y servicios publicados | 🟢 Pública | No |
+| Protocolo de tratamiento | 🔵 Interna | No |
+| Citas de pacientes | 🔴 Confidencial | Sí |
+| Facturas de pacientes | 🔴 Confidencial | Sí |
+| Nóminas | 🔴 Confidencial | Sí |
+| Plan de inversiones | 🔴 Confidencial | No |
+| Historias clínicas | 🔴 Confidencial | Sí |
+| Consentimientos firmados | 🔴 Confidencial | Sí |
 
-No toda la información confidencial contiene datos personales y no todos los datos personales tienen necesariamente carácter confidencial.
+</div>
 
-### 5.6 · NTFS Access Control
+No toda la información confidencial contiene datos personales. Su clasificación depende del impacto que tendría una divulgación no autorizada.
 
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-FF7139?style=flat-square)
-
-Modelo de permisos previsto para las carpetas departamentales.
+#### NTFS Directory Structure
 
 ```text
 C:\Clinica
 │
 ├── Direccion
+│
 ├── Recepcion
+│
 ├── Fisioterapia
+│
 └── Administracion
+    │
     └── Nominas
 ```
 
-| Folder | Modify — M | Read & Execute — RX |
-|:---|:---|:---|
-| Direccion | g-direccion | — |
-| Recepcion | g-recepcion | g-fisioterapia, g-direccion |
-| Fisioterapia | g-fisioterapia | g-direccion |
-| Administracion | g-administracion | g-direccion |
+Se eliminó el acceso general de Everyone a la carpeta raíz, se retiraron los permisos heredados de C:\ y se mantuvo el control total de Administrators y SYSTEM.
 
-La implementación y las pruebas de acceso continúan en desarrollo.
+El grupo Users conserva lectura y ejecución únicamente sobre la carpeta raíz.
 
-### 5.7 · Permission Inheritance Risk
+#### Access Control Matrix
 
-La herencia de permisos puede provocar accesos a información que no está justificada por las funciones de un usuario.
+<div align="center">
+
+| Folder | Dirección | Recepción | Fisioterapia | Administración |
+|:---|:---:|:---:|:---:|:---:|
+| Direccion | 🟣 M | — | — | — |
+| Recepcion | 🔵 RX | 🟣 M | 🔵 RX | — |
+| Fisioterapia | 🔵 RX | — | 🟣 M | — |
+| Administracion | 🔵 RX | — | — | 🟣 M |
+| Nominas | 🔵 RX | — | — | 🟣 M |
+
+![Modify](https://img.shields.io/badge/M-MODIFY-8B5CF6?style=flat-square)
+![Read](https://img.shields.io/badge/RX-READ_%26_EXECUTE-00B8FF?style=flat-square)
+![Full](https://img.shields.io/badge/F-FULL_CONTROL-FF7139?style=flat-square)
+
+</div>
+
+Los permisos administrativos de Administrators y SYSTEM no aparecen en esta matriz departamental.
+
+#### NTFS Permission Reference
+
+| Permission | Description |
+|:---:|:---|
+| F | Full Control — Control total |
+| M | Modify — Modificar |
+| RX | Read & Execute — Leer y ejecutar |
+| R | Read — Leer |
+| W | Write — Escribir |
+| OI | Object Inherit — Herencia en archivos |
+| CI | Container Inherit — Herencia en carpetas |
+| I | Inherited — Permiso heredado |
+
+#### Access Verification Results
+
+<div align="center">
+
+| Usuario | Operación | Resultado |
+|:---:|:---|:---:|
+| Pablo | Listar carpeta raíz | ✅ Allowed |
+| Pablo | Leer Recepcion | ✅ Allowed |
+| Pablo | Acceder a Administracion | 🔒 Denied |
+| Jorge | Leer Recepcion | ✅ Allowed |
+| Jorge | Escribir en Recepcion | 🔒 Denied |
+| Jorge | Escribir en Fisioterapia | ✅ Allowed |
+| Marta | Leer Nominas | ⚠️ Inherited Access |
+| Marta | Escribir en Administracion | 🔒 Denied |
+| Lucía | Acceder a Administracion tras su traslado | ✅ Allowed |
+| Lucía | Leer Nominas | ⚠️ Inherited Access |
+| Lucía | Acceder a Recepcion tras su traslado | 🔒 Denied |
+
+<br>
+
+<img src="./evidencias/A20_24-verificacion-accesos-ntfs-jorge.png" width="850"/>
+
+*Evidence 24 · NTFS Access Verification*
+
+</div>
+
+<details>
+<summary><b>📸 Evidence 25 · Verificación de accesos de Marta</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_25-verificacion-accesos-ntfs-marta.png" width="850"/>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>📸 Evidence 26 · Limpieza del fichero de prueba</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_26-limpieza-fichero-prueba.png" width="850"/>
+
+</div>
+
+</details>
+
+#### Security Finding · Permission Inheritance
+
+![Finding](https://img.shields.io/badge/SECURITY_FINDING-EXCESSIVE_PERMISSIONS-FF7139?style=for-the-badge)
+
+Los permisos heredados de Administración permiten acceder a Nóminas a identidades que podrían no necesitar dicha información.
 
 ```text
 Administracion
@@ -338,353 +482,511 @@ Administracion
 ├── g-direccion      → Read & Execute
 │
 └── Nominas
-    └── Inherited Permissions
-        ├── g-administracion → Modify
-        └── g-direccion      → Read & Execute
+    ├── g-administracion → Modify (inherited)
+    └── g-direccion      → RX (inherited)
 ```
 
-> Security finding: disponer de acceso técnico a un recurso no significa necesariamente estar autorizado a conocer su contenido.
+El traslado de Lucía a Administración demuestra cómo un cambio de grupo puede conceder acceso adicional a información confidencial.
 
-Se propone revisar los permisos específicos de las nóminas aplicando el principio de necesidad de conocer.
+**Medida propuesta:** configurar una ACL específica para Nóminas que limite el acceso al personal expresamente autorizado.
 
-### 📊 Implementation Progress
+**Estado:** riesgo residual identificado. La corrección específica no se ejecutó dentro del alcance realizado en clase.
 
-- [x] Creación de unidades organizativas.
-- [x] Creación de grupos de seguridad.
-- [x] Asignación de usuarios.
-- [x] Verificación de pertenencia a grupos.
-- [x] Configuración de políticas de contraseñas.
-- [x] Configuración de bloqueo de cuentas.
-- [x] Prueba de rechazo de contraseña.
-- [x] Verificación del bloqueo de cuentas.
-- [x] Clasificación de información.
-- [ ] Confirmación de recuperación de acceso.
-- [ ] Auditoría inicial de permisos NTFS.
-- [ ] Configuración de permisos departamentales.
-- [ ] Verificación de lectura y escritura.
-- [ ] Revisión de permisos heredados.
-- [ ] Resto de actividades del laboratorio.
-- [ ] Verificación final y conclusiones.
+<details>
+<summary><b>💻 PowerShell · NTFS Configuration</b></summary>
+
+```powershell
+icacls C:\Clinica /grant "Administrators:(OI)(CI)F" /grant "SYSTEM:(OI)(CI)F" /grant "Users:(RX)" /remove Everyone /inheritance:r
+
+icacls C:\Clinica\Direccion /grant "g-direccion:(OI)(CI)M"
+
+icacls C:\Clinica\Recepcion /grant "g-recepcion:(OI)(CI)M" /grant "g-fisioterapia:(OI)(CI)RX" /grant "g-direccion:(OI)(CI)RX"
+
+icacls C:\Clinica\Fisioterapia /grant "g-fisioterapia:(OI)(CI)M" /grant "g-direccion:(OI)(CI)RX"
+
+icacls C:\Clinica\Administracion /grant "g-administracion:(OI)(CI)M" /grant "g-direccion:(OI)(CI)RX"
+```
+
+</details>
+
+<details>
+<summary><b>💻 PowerShell · Access Control Verification</b></summary>
+
+```powershell
+net use T: \\localhost\Todo /user:FISIOS\jorge *
+
+dir T:\Recepcion
+
+echo hola > T:\Recepcion\prueba.txt
+
+echo hola > T:\Fisioterapia\prueba.txt
+
+net use * /delete /y
+
+del C:\Clinica\Fisioterapia\prueba.txt
+```
+
+El asterisco solicita la contraseña de manera interactiva sin mostrarla dentro del comando.
+
+</details>
 
 ---
 
+### 🔵 4.4 · Identity Lifecycle Management & PAM
 
-## 📸 06 · Lab Evidence
+Gestión del ciclo de vida de una identidad desde su incorporación hasta su baja, aplicando los cambios de acceso correspondientes a cada puesto de trabajo.
 
 <div align="center">
 
-![Evidence](https://img.shields.io/badge/LAB-TECHNICAL_EVIDENCE-8B5CF6?style=for-the-badge)
-![Verification](https://img.shields.io/badge/SECURITY-VERIFICATION-00B8FF?style=for-the-badge)
-![Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-FF7139?style=for-the-badge)
+![Joiner](https://img.shields.io/badge/JOINER-ALTA-FF7139?style=for-the-badge)
+![Mover](https://img.shields.io/badge/MOVER-CAMBIO-FF408D?style=for-the-badge)
+![Leaver](https://img.shields.io/badge/LEAVER-BAJA-8B5CF6?style=for-the-badge)
 
 </div>
 
-Evidencias técnicas obtenidas durante la configuración y securización del dominio fisios.internal.
+```text
+      JOINER                  MOVER                  LEAVER
+        │                       │                       │
+        ▼                       ▼                       ▼
+      LAURA                   LUCÍA                   CARMEN
+        │                       │                       │
+   Crear cuenta           Retirar permisos        Deshabilitar
+   Asignar grupo          del puesto anterior     identidad
+   Contraseña inicial     Asignar nuevo grupo     Mover a Bajas
+   Cambio obligatorio     Verificar accesos       Conservar datos
+        │                       │                       │
+        └───────────────────────┼───────────────────────┘
+                                ▼
+                   IDENTITY & ACCESS MANAGEMENT
+```
 
-### 👥 6.1 · Identity & Access Management
+#### 4.4.1 · Account Offboarding — Carmen
 
-<details>
-<summary><b>🟠 Evidence 01 · Organizational Units</b></summary>
+![Offboarding](https://img.shields.io/badge/ACCOUNT-DISABLED-FF408D?style=for-the-badge)
 
-<br>
+Deshabilitación de una antigua trabajadora que mantenía una cuenta activa dentro del dominio.
 
-![Creación de unidades organizativas](evidencias/A20_01-creacion-unidades-organizativas.png)
+- Deshabilitación de la identidad.
+- Traslado a la OU Bajas.
+- Verificación de la denegación de acceso.
+- Conservación de la cuenta para su posterior gestión autorizada.
 
-**Actividad:** creación de unidades organizativas mediante PowerShell.
-
-**Objetivo:** estructurar Active Directory según los departamentos de la clínica.
-
-**Security concept:** Identity Management.
-
-</details>
-
-<details>
-<summary><b>🟣 Evidence 02 · Security Groups</b></summary>
-
-<br>
-
-![Creación de grupos de seguridad](evidencias/A20_02-creacion-grupos-seguridad.png)
-
-**Actividad:** creación de grupos de seguridad departamentales.
-
-**Objetivo:** facilitar la administración centralizada de permisos.
-
-**Security concept:** Role-Based Access Control — RBAC.
-
-</details>
+**Resultado: System error 1331.**
 
 <details>
-<summary><b>🩷 Evidence 03 · Group Membership Assignment</b></summary>
-
-<br>
-
-![Asignación de usuarios a grupos](evidencias/A20_03-asignacion-usuarios-grupos.png)
-
-**Actividad:** asignación de usuarios a sus correspondientes grupos de seguridad.
-
-**Objetivo:** conceder permisos según las responsabilidades de cada trabajador.
-
-**Security concept:** Least Privilege.
-
-</details>
-
-<details>
-<summary><b>🔵 Evidence 04 · Group Membership Verification</b></summary>
-
-<br>
-
-![Verificación de pertenencia a grupos](evidencias/A20_04-verificacion-pertenencia-grupos.png)
-
-**Actividad:** comprobación de los miembros de los grupos mediante PowerShell.
-
-**Resultado:** verificación de la pertenencia de los usuarios a sus correspondientes departamentos.
-
-**Security concept:** Access Control Verification.
-
-</details>
-
----
-
-### 🔑 6.2 · Group Policy & Password Security
-
-| Evidence | Technical Activity |
-|:---:|:---|
-| 05 | Auditoría inicial de la política de contraseñas |
-| 06 | Configuración de la política de contraseñas |
-| 07 | Configuración del bloqueo de cuentas |
-| 08 | Verificación de la política de seguridad del dominio |
-
-<details>
-<summary><b>🔒 Evidence 07 · Account Lockout Policy</b></summary>
-
-<br>
-
-![Configuración del bloqueo de cuentas](evidencias/A20_07-configuracion-bloqueo-cuentas.png)
-
-**Actividad:** configuración de la política de bloqueo de cuentas mediante Default Domain Policy.
-
-| Security Setting | Value |
-|:---|:---:|
-| Account lockout threshold | 5 attempts |
-| Account lockout duration | 10 minutes |
-| Reset account lockout counter | 10 minutes |
-| Administrator account lockout | Enabled |
-
-**Objetivo:** limitar los intentos repetidos de autenticación.
-
-**Security concept:** Brute Force Protection.
-
-</details>
-
----
-
-### 🛡️ 6.3 · Authentication & Account Lockout
-
-| Evidence | Technical Activity |
-|:---:|:---|
-| 10 | Verificación del rechazo de contraseña insegura |
-| 13 | Verificación del bloqueo de la cuenta de Pablo |
-| 14 | Verificación del estado de desbloqueo |
-
-### Authentication Test Results
-
-| Attempt | System Result |
-|:---:|:---|
-| 01 | Error 86 — Incorrect password |
-| 02 | Error 86 — Incorrect password |
-| 03 | Error 86 — Incorrect password |
-| 04 | Error 86 — Incorrect password |
-| 05 | Error 86 — Incorrect password |
-| 06 | Error 1909 — Account locked |
-
-| Active Directory Property | Observed Value |
-|:---|:---:|
-| LockedOut | True |
-| badPwdCount | 5 |
-
-**Security result:** verificación del funcionamiento de la política de bloqueo de cuentas.
-
----
-
-### 📂 6.4 · NTFS Access Control
-
-![Status](https://img.shields.io/badge/STATUS-PENDING_EVIDENCE-FF7139?style=flat-square)
-
-Las evidencias correspondientes a la auditoría, configuración y verificación de permisos NTFS se incorporarán conforme avance el laboratorio.
-
----
-
-### 📁 Evidence Repository
+<summary><b>📸 Evidencias 27, 28 y 29 · Account Offboarding</b></summary>
 
 <div align="center">
 
-[![Evidence Directory](https://img.shields.io/badge/EXPLORE-LAB_EVIDENCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](./evidencias/)
+<img src="./evidencias/A20_27-auditoria-cuenta-activa-carmen.png" width="850"/>
+
+*Auditoría de la cuenta activa*
+
+<img src="./evidencias/A20_28-deshabilitacion-traslado-carmen.png" width="850"/>
+
+*Deshabilitación y traslado*
+
+<img src="./evidencias/A20_29-verificacion-acceso-denegado-carmen.png" width="850"/>
+
+*Verificación del acceso denegado*
 
 </div>
 
-> Todas las evidencias pertenecen a un entorno virtualizado y controlado con datos ficticios. No se publican credenciales válidas ni información personal real.
+</details>
 
 ---
 
+#### 4.4.2 · Account Onboarding — Laura
 
-## 💻 07 · Commands & Technical Notes
+![Onboarding](https://img.shields.io/badge/ACCOUNT-CREATED-2EA043?style=for-the-badge)
+
+Creación de una nueva identidad para Laura, incorporada al departamento de fisioterapia.
+
+- Rechazo de una contraseña que no cumple los requisitos.
+- Creación de la cuenta.
+- Incorporación al grupo g-fisioterapia.
+- Cambio obligatorio de contraseña en el primer inicio de sesión.
+
+**Resultado: System error 1907.**
+
+<details>
+<summary><b>📸 Evidencias 31, 32, 33 y 34 · Account Onboarding</b></summary>
 
 <div align="center">
+
+<img src="./evidencias/A20_31-rechazo-contrasena-insegura-laura.png" width="850"/>
+
+*Password Policy Enforcement*
+
+<img src="./evidencias/A20_32-creacion-usuario-laura.png" width="850"/>
+
+*New Identity*
+
+<img src="./evidencias/A20_33-alta-laura-asignacion-grupo-fisioterapia.png" width="850"/>
+
+*Security Group Assignment*
+
+<img src="./evidencias/A20_34-verificacion-cambio-obligatorio-contrasena-laura.png" width="850"/>
+
+*Mandatory Password Change*
+
+</div>
+
+</details>
+
+---
+
+#### 4.4.3 · Department Transfer — Lucía
+
+![Department Transfer](https://img.shields.io/badge/IDENTITY-UPDATED-00B8FF?style=for-the-badge)
+
+Traslado de Lucía desde Recepción al departamento de Administración.
+
+```text
+      ESTADO INICIAL                    ESTADO FINAL
+
+      g-recepcion                     g-administracion
+           │                                  ▲
+           └─────── REMOVE ─── ADD ────────────┘
+
+        Revocación                    Nueva autorización
+```
+
+Se retiraron los permisos del puesto anterior y se asignaron los correspondientes al nuevo departamento.
+
+<details>
+<summary><b>💻 PowerShell · Department Transfer</b></summary>
+
+```powershell
+Remove-ADGroupMember g-recepcion -Members lucia
+
+Add-ADGroupMember g-administracion -Members lucia
+
+Get-ADPrincipalGroupMembership lucia |
+Select-Object Name
+```
+
+</details>
+
+<details>
+<summary><b>📸 Evidencias 35 y 36 · Access Rights Update</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_35-cambio-departamento-grupos-lucia.png" width="850"/>
+
+*Group Membership Modification*
+
+<img src="./evidencias/A20_36-verificacion-nuevos-accesos-ntfs-lucia.png" width="850"/>
+
+*New Access Verification*
+
+</div>
+
+</details>
+
+---
+
+#### 4.4.4 · Shared Account Disablement
+
+![Shared Account](https://img.shields.io/badge/SHARED_ACCOUNT-DISABLED-2EA043?style=for-the-badge)
+
+Deshabilitación de la cuenta compartida de Recepción y traslado a la OU Bajas.
+
+```text
+        ANTES                             DESPUÉS
+
+  Cuenta compartida                  Identidades individuales
+       recepcion                       ┌──────────────┐
+           │                           │    Pablo     │
+       ┌───┴───┐                       └──────────────┘
+       ▼       ▼                       ┌──────────────┐
+     Pablo    Lucía                    │    Lucía     │
+                                       └──────────────┘
+  Identidad ambigua                   Mejor trazabilidad
+```
+
+La utilización de cuentas individuales facilita identificar a qué identidad se atribuyen las acciones registradas.
+
+**Resultado: System error 1331.**
+
+<details>
+<summary><b>📸 Evidencias 37, 38, 38a y 39 · Shared Account Security</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_37-auditoria-cuenta-compartida-recepcion.png" width="850"/>
+
+*Shared Account Audit*
+
+<img src="./evidencias/A20_38-deshabilitacion-traslado-cuenta-recepcion.png" width="850"/>
+
+*Account Disablement*
+
+<img src="./evidencias/A20_38a-verificacion-ou-bajas.png" width="850"/>
+
+*Offboarding Organizational Unit*
+
+<img src="./evidencias/A20_39-verificacion-acceso-denegado-cuenta-recepcion.png" width="850"/>
+
+*Access Denied Verification*
+
+</div>
+
+</details>
+
+---
+
+#### 4.4.5 · Privileged Access Management — PAM
+
+<div align="center">
+
+![PAM](https://img.shields.io/badge/PAM-PRIVILEGED_ACCESS_MANAGEMENT-8B5CF6?style=for-the-badge)
+
+</div>
+
+Separación de la cuenta utilizada para las tareas ordinarias y la cuenta destinada exclusivamente a labores administrativas.
+
+```text
+                       PERSONAL TÉCNICO
+                               │
+                  ┌────────────┴────────────┐
+                  ▼                         ▼
+           ┌─────────────┐          ┌───────────────┐
+           │   tecnico   │          │  adm-tecnico  │
+           │Domain Users │          │ Domain Admins │
+           └──────┬──────┘          └───────┬───────┘
+                  │                         │
+          Trabajo ordinario          Administración
+                  │                         │
+                  ▼                         ▼
+            C$ · DENIED               C$ · ALLOWED
+```
+
+<div align="center">
+
+| Standard Account | Privileged Account |
+|:---:|:---:|
+| ![User](https://img.shields.io/badge/tecnico-00B8FF?style=for-the-badge) | ![Admin](https://img.shields.io/badge/adm--tecnico-8B5CF6?style=for-the-badge) |
+| Domain Users | Domain Admins |
+| Sin privilegios administrativos | Privilegios administrativos |
+| 🔒 Error 5 | ✅ Acceso permitido |
+
+<br>
+
+<img src="./evidencias/A20_41-asignacion-verificacion-privilegios-administrativos.png" width="850"/>
+
+*Evidence 41 · Privileged Account Verification*
+
+</div>
+
+<details>
+<summary><b>📸 Evidence 40 · Creación de cuentas técnicas</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_40-creacion-cuentas-tecnico-adm-tecnico.png" width="850"/>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>📸 Evidence 42a & 42b · Access Control Comparison</b></summary>
+
+<div align="center">
+
+### Standard Account
+
+<img src="./evidencias/A20_42a-acceso-administrativo-denegado-tecnico.png" width="850"/>
+
+![Denied](https://img.shields.io/badge/ACCESS-DENIED-FF408D?style=for-the-badge)
+
+### Privileged Account
+
+<img src="./evidencias/A20_42b-acceso-administrativo-permitido-adm-tecnico.png" width="850"/>
+
+![Allowed](https://img.shields.io/badge/ACCESS-ALLOWED-2EA043?style=for-the-badge)
+
+</div>
+
+</details>
+
+#### PAM Security Controls
+
+| Control | Estado |
+|:---|:---:|
+| Separación de cuentas | ✅ Implementado |
+| Uso privilegiado solo cuando sea necesario | 🟠 Recomendado |
+| Registro y revisión de actividad | 🟠 No acreditado |
+| Gestor seguro de contraseñas | 🟠 No implantado |
+| Revisión periódica de privilegios | 🟠 No implantado |
+
+La separación de cuentas es una medida inicial de PAM. La pertenencia a Domain Admins concede privilegios amplios que deben limitarse y revisarse.
+
+<details>
+<summary><b>💻 PowerShell · Privileged Access Management</b></summary>
+
+```powershell
+New-ADUser -Name tecnico -SamAccountName tecnico -Path "OU=Sistemas,DC=fisios,DC=internal" -AccountPassword (Read-Host -AsSecureString "Contraseña de tecnico") -Enabled $true
+
+New-ADUser -Name adm-tecnico -SamAccountName adm-tecnico -Path "OU=Sistemas,DC=fisios,DC=internal" -AccountPassword (Read-Host -AsSecureString "Contraseña de adm-tecnico") -Enabled $true
+
+Add-ADGroupMember "Domain Admins" -Members adm-tecnico
+```
+
+```powershell
+net use \\localhost\C$ /user:FISIOS\tecnico *
+
+net use * /delete /y
+
+net use \\localhost\C$ /user:FISIOS\adm-tecnico *
+
+net use * /delete /y
+```
+
+</details>
+
+---
+
+#### 4.4.6 · Mandatory Password Change
+
+![Password Change](https://img.shields.io/badge/PASSWORD_CHANGE-ENFORCED-2EA043?style=for-the-badge)
+
+Configuración del cambio obligatorio de contraseña para las cuentas del personal de la clínica.
+
+Se verificó mediante la cuenta de Jorge que era necesario realizar el cambio antes de continuar con el acceso normal.
+
+**Resultado: System error 1907.**
+
+<div align="center">
+
+<img src="./evidencias/A20_43-configuracion-cambio-obligatorio-contrasenas.png" width="850"/>
+
+*Evidence 43 · Password Change Enforcement*
+
+</div>
+
+<details>
+<summary><b>📸 Evidence 44 · Password Change Verification</b></summary>
+
+<div align="center">
+
+<img src="./evidencias/A20_44-verificacion-cambio-obligatorio-contrasena-jorge.png" width="850"/>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>💻 PowerShell · Mandatory Password Change</b></summary>
+
+```powershell
+Get-ADUser -Filter * -SearchBase "OU=Direccion,DC=fisios,DC=internal" |
+Set-ADUser -PasswordNeverExpires $false -ChangePasswordAtLogon $true
+
+Get-ADUser -Filter * -SearchBase "OU=Recepcion,DC=fisios,DC=internal" |
+Set-ADUser -PasswordNeverExpires $false -ChangePasswordAtLogon $true
+
+Get-ADUser -Filter * -SearchBase "OU=Fisioterapia,DC=fisios,DC=internal" |
+Set-ADUser -PasswordNeverExpires $false -ChangePasswordAtLogon $true
+
+Get-ADUser -Filter * -SearchBase "OU=Administracion,DC=fisios,DC=internal" |
+Set-ADUser -PasswordNeverExpires $false -ChangePasswordAtLogon $true
+```
+
+</details>
+
+La configuración exige el cambio de contraseña en el siguiente inicio de sesión. No implica que todos los usuarios hayan realizado ya dicho cambio.
+
+---
+
+## 📸 05 · Technical Evidence Repository
+
+<div align="center">
+
+![Evidence](https://img.shields.io/badge/TECHNICAL_EVIDENCE-47-8B5CF6?style=for-the-badge)
+![Verification](https://img.shields.io/badge/SECURITY_CONTROLS-VERIFIED-00B8FF?style=for-the-badge)
+
+</div>
+
+El laboratorio dispone de una colección de evidencias que documentan la configuración, administración y comprobación de los controles de seguridad.
+
+Las capturas más representativas aparecen integradas en los apartados correspondientes. El conjunto completo se encuentra en el directorio de evidencias.
+
+<div align="center">
+
+| Evidence | Security Area | Status |
+|:---:|:---|:---:|
+| 01–04 | Active Directory & Security Groups | ✅ |
+| 05–16 | Password Policy & Account Lockout | ✅ |
+| 17–26 | NTFS Access Control | ✅ |
+| 27–29 | Account Offboarding | ✅ |
+| 30–34 | Account Onboarding | ✅ |
+| 35–36 | Department Transfer | ✅ |
+| 37–39 | Shared Account Disablement | ✅ |
+| 40–42b | Privileged Access Management | ✅ |
+| 43–44 | Mandatory Password Change | ✅ |
+
+<br>
+
+[![Evidence Repository](https://img.shields.io/badge/VIEW_ALL_47_EVIDENCES-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](./evidencias/)
+
+</div>
+
+> Todas las actividades pertenecen a un entorno docente y virtualizado. Las identidades del caso son ficticias. Las credenciales y los datos personales reales deben mantenerse fuera del repositorio público.
+
+---
+
+## 💻 06 · Technical Reference
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="65" height="65"/>
+
+<br><br>
 
 ![PowerShell](https://img.shields.io/badge/COMMAND_LINE-POWERSHELL-8B5CF6?style=for-the-badge)
 
 </div>
 
-<details>
-<summary><b>📁 Organizational Units</b></summary>
-
-<br>
-
-```powershell
-New-ADOrganizationalUnit -Name Recepcion -Path "DC=fisios,DC=internal"
-```
-
-Creación de una unidad organizativa dentro del dominio.
-
-```powershell
-Get-ADOrganizationalUnit -Filter * |
-Select-Object Name, DistinguishedName
-```
-
-Consulta de las unidades organizativas existentes.
-
-</details>
-
-<details>
-<summary><b>👥 Security Groups & Membership</b></summary>
-
-<br>
-
-```powershell
-New-ADGroup -Name g-recepcion -GroupScope Global -Path "OU=Recepcion,DC=fisios,DC=internal"
-```
-
-```powershell
-Add-ADGroupMember g-recepcion -Members lucia,pablo
-```
-
-```powershell
-Get-ADGroupMember g-recepcion | Select-Object Name
-```
-
-```powershell
-Get-ADGroupMember g-fisioterapia | Select-Object Name
-```
-
-Creación, asignación y verificación de grupos de seguridad.
-
-</details>
-
-<details>
-<summary><b>🔑 Domain Password Policy</b></summary>
-
-<br>
-
-```powershell
-Get-ADDefaultDomainPasswordPolicy
-```
-
-Consulta de la política de contraseñas del dominio.
-
-```powershell
-gpupdate /force
-```
-
-Actualización de las políticas de grupo.
-
-</details>
-
-<details>
-<summary><b>🔒 Account Lockout Verification</b></summary>
-
-<br>
-
-```powershell
-Get-ADUser pablo -Properties LockedOut,badPwdCount |
-Select-Object Name,LockedOut,badPwdCount
-```
-
-| Property | Description |
+| Command | Function |
 |:---|:---|
-| LockedOut | Estado de bloqueo de la cuenta |
-| badPwdCount | Contador de contraseñas incorrectas |
+| New-ADOrganizationalUnit | Crear unidades organizativas |
+| New-ADGroup | Crear grupos de seguridad |
+| New-ADUser | Crear usuarios del dominio |
+| Get-ADUser | Consultar propiedades de usuarios |
+| Add-ADGroupMember | Añadir miembros |
+| Remove-ADGroupMember | Retirar miembros |
+| Get-ADGroupMember | Consultar miembros |
+| Get-ADPrincipalGroupMembership | Consultar pertenencia a grupos |
+| Get-ADDefaultDomainPasswordPolicy | Consultar política de contraseñas |
+| Set-ADUser | Modificar propiedades de usuarios |
+| Unlock-ADAccount | Desbloquear cuentas |
+| gpupdate /force | Actualizar políticas de grupo |
+| icacls | Consultar y modificar ACL |
+| net use | Gestionar conexiones de red |
+| dir | Listar directorios |
+| del | Eliminar archivos |
 
-</details>
+### Windows System Error Codes
 
-<details>
-<summary><b>🔓 Account Recovery</b></summary>
+<div align="center">
 
-<br>
+| Error | Description | Interpretation |
+|:---:|:---|:---|
+| 5 | Access is denied | Acceso denegado |
+| 86 | Incorrect network password | Contraseña incorrecta |
+| 1326 | Logon failure | Credenciales incorrectas |
+| 1331 | Account disabled | Cuenta deshabilitada |
+| 1907 | Password must be changed | Cambio obligatorio |
+| 1909 | Account locked out | Cuenta bloqueada |
 
-```powershell
-Unlock-ADAccount -Identity pablo
-```
-
-Permite desbloquear una cuenta mediante una operación administrativa autorizada.
-
-</details>
-
-<details>
-<summary><b>🌐 SMB Authentication</b></summary>
-
-<br>
-
-```powershell
-net use T: \\localhost\Todo /user:FISIOS\pablo *
-```
-
-El asterisco permite introducir la contraseña de forma interactiva sin incluirla en el comando.
-
-```powershell
-dir T:\
-```
-
-```powershell
-net use T: /delete /y
-```
-
-Cierre de la conexión de red utilizada en la prueba.
-
-</details>
-
-<details>
-<summary><b>📂 NTFS Permissions — Planned Implementation</b></summary>
-
-<br>
-
-```powershell
-icacls C:\Clinica
-```
-
-Consulta de los permisos actuales.
-
-```powershell
-icacls C:\Clinica\Recepcion
-```
-
-Consulta de los permisos de un departamento.
-
-| Parameter | Function |
-|:---|:---|
-| /grant | Conceder permisos |
-| /remove | Eliminar permisos de una identidad |
-| /inheritance:r | Desactivar y eliminar permisos heredados |
-| /inheritance:d | Desactivar y conservar permisos heredados como explícitos |
-
-Estos comandos forman parte del siguiente bloque de trabajo.
-
-</details>
+</div>
 
 ---
 
-## 🔐 08 · Security Impact
-
-### Confidentiality · Integrity · Availability
+## 🔐 07 · Security Impact & Risk Management
 
 <div align="center">
 
@@ -694,87 +996,160 @@ Estos comandos forman parte del siguiente bloque de trabajo.
 
 </div>
 
-| Dimension | Security Objective |
-|:---|:---|
-| Confidentiality | Evitar accesos no autorizados |
-| Integrity | Evitar modificaciones indebidas |
-| Availability | Mantener y recuperar el acceso legítimo |
+```text
+                    CONFIDENTIALITY
+                           ▲
+                          / \
+                         /   \
+                        / CIA \
+                       /       \
+                      /_________\
+               INTEGRITY     AVAILABILITY
+```
 
-### Risk Management
-
-| Risk Element | Practical Application |
-|:---|:---|
-| Asset | Cuentas e información de la clínica |
-| Threat | Fuerza bruta y accesos indebidos |
-| Vulnerability | Contraseñas débiles y permisos excesivos |
-| Risk | Acceso no autorizado |
-| Safeguard | GPO, bloqueo de cuentas y permisos NTFS |
-| Treatment | Risk mitigation |
-
-### Preventive · Detective · Corrective Controls
-
-| Security Control | Type |
-|:---|:---:|
-| Password policy | Preventive |
-| Account lockout | Preventive |
-| Security groups | Preventive |
-| NTFS permissions | Preventive |
-| Account status verification | Detective |
-| Permission auditing | Detective |
-| Authorized account recovery | Corrective |
-
-### ISO/IEC 27002:2022
-
-| Control | Description |
+| Dimensión | Aplicación |
 |:---:|:---|
-| 5.12 | Classification of information |
-| 5.15 | Access control |
-| 5.16 | Identity management |
-| 5.17 | Authentication information |
-| 5.18 | Access rights |
-| 8.3 | Information access restriction |
-| 8.5 | Secure authentication |
+| Confidencialidad | Protección de información frente a accesos no autorizados. |
+| Integridad | Prevención de modificaciones indebidas. |
+| Disponibilidad | Acceso legítimo a los recursos y recuperación autorizada de cuentas. |
 
-### Esquema Nacional de Seguridad — ENS
+### Security Risk Treatment
 
-| Measure | Description |
-|:---:|:---|
-| op.acc.1 | Identificación |
-| op.acc.2 | Requisitos de acceso |
-| op.acc.4 | Proceso de gestión de derechos de acceso |
-| op.acc.6 | Mecanismo de autenticación de usuarios de la organización |
+<div align="center">
 
-La relación con estos controles tiene una finalidad formativa y no constituye una certificación de cumplimiento normativo.
+| Risk | Safeguard | Result |
+|:---|:---|:---:|
+| Weak Passwords | Password Policy | 🟢 Mitigado |
+| Brute Force | Account Lockout | 🟢 Mitigado |
+| Excessive Permissions | NTFS ACL | 🔵 Reducido |
+| Former Employees | Account Offboarding | 🟢 Mitigado |
+| Shared Accounts | Individual Accounts | 🔵 Reducido |
+| Excessive Privileges | Account Separation | 🔵 Reducido |
+| Payroll Permission Inheritance | Security Analysis | 🟠 Riesgo residual |
+
+</div>
+
+### Preventive · Detective · Corrective
+
+| Tipo de control | Aplicación práctica |
+|:---|:---|
+| Preventivo | GPO, ACL, bloqueo de cuentas, mínimo privilegio. |
+| Detectivo | Auditoría de accesos y comprobación de permisos. |
+| Correctivo | Recuperación de cuentas y revocación de accesos indebidos. |
+
+### Security Framework Alignment
+
+La práctica está relacionada con los ámbitos de clasificación de información, gestión de identidades, control de acceso, derechos de acceso y autenticación segura de ISO/IEC 27002 y del Esquema Nacional de Seguridad.
+
+Esta relación es formativa y no constituye una certificación de cumplimiento normativo.
 
 ---
 
-## 📝 09 · Conclusions
+## 🔄 08 · Linux vs. Windows Security
 
-Durante esta práctica he trabajado con la administración centralizada de identidades mediante Active Directory, creando unidades organizativas, grupos de seguridad y asignando usuarios según sus responsabilidades.
+<div align="center">
 
-He configurado políticas de contraseñas y comprobado su funcionamiento mediante pruebas controladas de autenticación, verificando el rechazo de contraseñas inseguras y el bloqueo de cuentas tras varios intentos fallidos.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="60" height="60"/>
 
-También he analizado la clasificación de la información de la clínica y los riesgos derivados de la herencia de permisos, relacionándolos con el principio de mínimo privilegio y la necesidad de conocer.
+&nbsp;&nbsp;&nbsp;
 
-La práctica me permite ampliar los conocimientos adquiridos en Linux durante A19 y trasladarlos a la administración y securización de entornos Windows Server.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="60" height="60"/>
 
-### 🚧 Current Status
+<br><br>
 
-El laboratorio continúa en desarrollo. Las conclusiones definitivas se incorporarán después de completar las actividades restantes y verificar las medidas de seguridad aplicadas.
+![Linux](https://img.shields.io/badge/A19-LINUX_SECURITY-FF7139?style=for-the-badge&logo=linux&logoColor=white)
+![Windows](https://img.shields.io/badge/A20-WINDOWS_SECURITY-00B8FF?style=for-the-badge)
+
+| Linux — A19 | Windows — A20 |
+|:---:|:---:|
+| Usuarios locales | Usuarios del dominio |
+| Linux Groups | AD Security Groups |
+| chmod | icacls |
+| getfacl | icacls |
+| setfacl | icacls /grant |
+| ls | dir |
+| rm | del |
+| ext4 | NTFS |
+| sudo | Cuentas privilegiadas |
+| Gestión local | Gestión centralizada |
+
+</div>
+
+Ambos entornos permiten aplicar los principios de mínimo privilegio, gestión de identidades y control de acceso mediante mecanismos diferentes.
+
+Estas herramientas tienen funciones relacionadas, aunque no constituyen equivalencias exactas.
+
+---
+
+## 📝 09 · Conclusions & Professional Skills
+
+Durante esta práctica he trabajado con la administración y securización de identidades mediante Active Directory.
+
+He configurado unidades organizativas, grupos de seguridad, políticas de contraseñas y permisos NTFS, verificando el funcionamiento de los controles mediante diferentes identidades del dominio.
+
+He comprendido la importancia de comprobar los permisos efectivos, especialmente cuando existen permisos heredados que pueden proporcionar acceso innecesario a información confidencial.
+
+La gestión del ciclo de vida de las identidades, las cuentas individuales y la separación de cuentas privilegiadas permiten reducir riesgos y mejorar la trazabilidad de las operaciones.
+
+### Acquired Skills
+
+<div align="center">
+
+![IAM](https://img.shields.io/badge/Identity_Management-FF7139?style=for-the-badge)
+![RBAC](https://img.shields.io/badge/Role_Based_Access-FF408D?style=for-the-badge)
+![PAM](https://img.shields.io/badge/Privileged_Access-8B5CF6?style=for-the-badge)
+
+![AD](https://img.shields.io/badge/Active_Directory-00B8FF?style=for-the-badge)
+![Hardening](https://img.shields.io/badge/Windows_Hardening-FF7139?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-8B5CF6?style=for-the-badge)
+
+![Risk](https://img.shields.io/badge/Risk_Management-FF408D?style=for-the-badge)
+![Audit](https://img.shields.io/badge/Security_Auditing-00B8FF?style=for-the-badge)
+![Defense](https://img.shields.io/badge/Defensive_Security-8B5CF6?style=for-the-badge)
+
+</div>
+
+### Final Lab Status
+
+<div align="center">
+
+| Deliverable | Status |
+|:---|:---:|
+| Active Directory Organization | ✅ Completed |
+| Password Policy | ✅ Completed |
+| Account Lockout | ✅ Verified |
+| Information Classification | ✅ Completed |
+| NTFS Access Control | ✅ Verified |
+| Identity Lifecycle | ✅ Completed |
+| Privileged Account Separation | ✅ Verified |
+| Mandatory Password Change | ✅ Configured |
+| Technical Evidence | ✅ Uploaded |
+| Security Findings | ✅ Documented |
+| Alcance académico 1–4 | ✅ Completed |
+
+<br>
+
+![Progress](https://img.shields.io/badge/CLASS_SCOPE-100%25-2EA043?style=for-the-badge)
+![Evidence](https://img.shields.io/badge/EVIDENCE-47-8B5CF6?style=for-the-badge)
+![Risk](https://img.shields.io/badge/RESIDUAL_RISK-DOCUMENTED-FF7139?style=for-the-badge)
+
+</div>
+
+La práctica queda finalizada dentro del alcance realizado en clase, correspondiente a los apartados 1 a 4.
+
+Se documentan los resultados obtenidos y los riesgos residuales identificados, sin presentar como realizadas actividades que quedaron fuera del alcance.
 
 ---
 
 <div align="center">
 
-![Learning](https://img.shields.io/badge/CONTINUOUS-LEARNING-FF7139?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/DEFENSIVE-SECURITY-FF408D?style=for-the-badge)
-![IAM](https://img.shields.io/badge/IDENTITY-ACCESS_MANAGEMENT-8B5CF6?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1800&color=FF408D&center=true&vCenter=true&width=650&lines=Learning+by+doing.;Securing+by+understanding.;Building+my+path+in+Cybersecurity."/>
 
 **Sandra De Tena Gómez**
 
-*Cybersecurity · Active Directory · Windows Security*
+*Cybersecurity · Identity & Access Management · Windows Security*
 
-*Learning by doing. Securing by understanding.*
+[![GitHub](https://img.shields.io/badge/GitHub-SandraDeTena-0B1120?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SandraDeTena)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=100&section=footer" width="100%"/>
 
