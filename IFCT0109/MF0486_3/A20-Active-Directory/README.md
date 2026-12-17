@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=230&section=header&text=Active%20Directory%20Security&fontSize=35&fontColor=F1F5F9&animation=fadeIn&fontAlignY=35&desc=A20%20%7C%20Identity%20%26%20Access%20Management&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=220&section=header&text=Active%20Directory%20Security&fontSize=35&fontColor=F1F5F9&fontAlignY=35&desc=A20%20-%20Cybersecurity%20Lab&descAlignY=58" width="100%" alt="Active Directory Security"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=00B8FF&center=true&vCenter=true&width=650&lines=Active+Directory+%7C+Windows+Server;Identity+%26+Access+Management;Group+Policy+%7C+Password+Security;NTFS+Permissions+%7C+Least+Privilege;Privileged+Access+Management+%7C+PAM"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=00B8FF&center=true&vCenter=true&width=650&lines=Active+Directory;Identity+and+Access+Management;Windows+Server+Security;NTFS+Permissions;Privileged+Access+Management" alt="Cybersecurity Skills"/>
 
 <br>
 
