@@ -160,7 +160,7 @@ sudo apt update
 | apt update | Actualizar el índice de los repositorios |
 
 <p align="center">
-  <img src="./evidencias/A24_01-actualizacion-indice-paquetes%281%29.webp" width="850" alt="Actualización del índice APT"/>
+  <img src="./evidencias/A24_01-actualizacion-indice-paquetes.png" width="850" alt="Actualización del índice APT"/>
 </p>
 
 <p align="center"><em>Evidence 01 · Package Index Refresh</em></p>
@@ -192,7 +192,7 @@ apt list --upgradable
 Este comando permite identificar los paquetes instalados que tienen una versión más reciente disponible.
 
 <p align="center">
-  <img src="./evidencias/A24_02-auditoria-paquetes-actualizables%281%29.webp" width="850" alt="Listado de paquetes APT"/>
+  <img src="./evidencias/A24_02-auditoria-paquetes-actualizables.png" width="850" alt="Listado de paquetes APT"/>
 </p>
 
 <p align="center"><em>Evidence 02 · Package Listing</em></p>
@@ -210,7 +210,7 @@ apt changelog openssl
 El registro de cambios permite consultar las correcciones incorporadas en las distintas versiones de OpenSSL.
 
 <p align="center">
-  <img src="./evidencias/A24_03-identificacion-cve-openssl%281%29.webp" width="850" alt="Identificación de vulnerabilidades CVE de OpenSSL"/>
+  <img src="./evidencias/A24_03-identificacion-cve-openssl.png" width="850" alt="Identificación de vulnerabilidades CVE de OpenSSL"/>
 </p>
 
 <p align="center"><em>Evidence 03 · CVE Identification</em></p>
@@ -246,7 +246,7 @@ sudo apt install openssl
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_04-instalacion-parche-openssl%281%29.webp" width="850" alt="Instalación del parche de OpenSSL"/>
+  <img src="./evidencias/A24_04-instalacion-parche-openssl.png" width="850" alt="Instalación del parche de OpenSSL"/>
 </p>
 
 <p align="center"><em>Evidence 04 · Security Patch Installation</em></p>
@@ -276,7 +276,7 @@ apt policy openssl
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_05-verificacion-version-openssl%281%29.webp" width="850" alt="Verificación de versión OpenSSL"/>
+  <img src="./evidencias/A24_05-verificacion-version-openssl.png" width="850" alt="Verificación de versión OpenSSL"/>
 </p>
 
 <p align="center"><em>Evidence 05 · Patch Verification</em></p>
@@ -311,7 +311,7 @@ sudo htpasswd /etc/apache2/gestion.htpasswd admin
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_06-cambio-contrasena-aplicacion-web%281%29.webp" width="850" alt="Cambio de contraseña de la aplicación web"/>
+  <img src="./evidencias/A24_06-cambio-contrasena-aplicacion-web.png" width="850" alt="Cambio de contraseña de la aplicación web"/>
 </p>
 
 <p align="center"><em>Evidence 06 · Credential Rotation</em></p>
@@ -335,7 +335,7 @@ Los valores sensibles del fichero de autenticación se han ocultado en las evide
 Se accede a la aplicación desde Firefox utilizando las credenciales de fábrica.
 
 <p align="center">
-  <img src="./evidencias/A24_07-rechazo-credenciales-predeterminadas%281%29.webp" width="850" alt="Error HTTP 401 Unauthorized"/>
+  <img src="./evidencias/A24_07-rechazo-credenciales-predeterminadas.png" width="850" alt="Error HTTP 401 Unauthorized"/>
 </p>
 
 <p align="center"><em>Evidence 07 · Authentication Denied</em></p>
@@ -353,7 +353,7 @@ La respuesta demuestra que las credenciales anteriores ya no permiten acceder a 
 ### 5.3 · Verificación de la nueva contraseña
 
 <p align="center">
-  <img src="./evidencias/A24_08-verificacion-autenticacion-web%281%29.webp" width="850" alt="Acceso autorizado al programa de gestión"/>
+  <img src="./evidencias/A24_08-verificacion-autenticacion-web.png" width="850" alt="Acceso autorizado al programa de gestión"/>
 </p>
 
 <p align="center"><em>Evidence 08 · Authorized Access</em></p>
@@ -380,7 +380,7 @@ sudo htpasswd -v /etc/apache2/gestion.htpasswd admin
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_09-verificacion-hash-salt%281%29.webp" width="850" alt="Verificación de contraseña, hash y sal"/>
+  <img src="./evidencias/A24_09-verificacion-hash-salt.png" width="850" alt="Verificación de contraseña, hash y sal"/>
 </p>
 
 <p align="center"><em>Evidence 09 · Hash and Salt Verification</em></p>
@@ -431,7 +431,7 @@ sudo ss -tulpn
 | -n | Puertos y direcciones numéricas |
 
 <p align="center">
-  <img src="./evidencias/A24_10-auditoria-inicial-puertos-linux%281%29.webp" width="850" alt="Auditoría inicial de servicios Linux"/>
+  <img src="./evidencias/A24_10-auditoria-inicial-puertos-linux.png" width="850" alt="Auditoría inicial de servicios Linux"/>
 </p>
 
 <p align="center"><em>Evidence 10 · Initial Service Auditing</em></p>
@@ -461,7 +461,7 @@ sudo ss -tulpn
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_11-desinstalacion-servicio-telnet%281%29.webp" width="850" alt="Desinstalación del servicio Telnet"/>
+  <img src="./evidencias/A24_11-desinstalacion-servicio-telnet.png" width="850" alt="Desinstalación del servicio Telnet"/>
 </p>
 
 <p align="center"><em>Evidence 11 · Telnet Removal</em></p>
@@ -505,7 +505,7 @@ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_12-configuracion-bind-address-mariadbA%281%29.webp" width="850" alt="Configuración inicial de MariaDB"/>
+  <img src="./evidencias/A24_12-configuracion-bind-address-mariadbA.png" width="850" alt="Configuración inicial de MariaDB"/>
 </p>
 
 <p align="center"><em>Evidence 12A · Before Hardening</em></p>
@@ -529,7 +529,7 @@ bind-address = 127.0.0.1
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_12-configuracion-bind-address-mariadbB%281%29.webp" width="850" alt="Configuración de MariaDB restringida a localhost"/>
+  <img src="./evidencias/A24_12-configuracion-bind-address-mariadbB.png" width="850" alt="Configuración de MariaDB restringida a localhost"/>
 </p>
 
 <p align="center"><em>Evidence 12B · After Hardening</em></p>
@@ -553,7 +553,7 @@ sudo ss -tulpn
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_13-verificacion-escucha-local-mariadb%281%29.webp" width="850" alt="Verificación de escucha local de MariaDB"/>
+  <img src="./evidencias/A24_13-verificacion-escucha-local-mariadb.png" width="850" alt="Verificación de escucha local de MariaDB"/>
 </p>
 
 <p align="center"><em>Evidence 13 · Local Listening Verification</em></p>
@@ -585,7 +585,7 @@ mariadb -u gestion -p -h 192.168.10.10 -e "SELECT * FROM gestion.citas"
 ```
 
 <p align="center">
-  <img src="./evidencias/A24_14-verificacion-acceso-local-base-datos%281%29.webp" width="850" alt="Acceso local permitido y acceso mediante IP LAN denegado"/>
+  <img src="./evidencias/A24_14-verificacion-acceso-local-base-datos.png" width="850" alt="Acceso local permitido y acceso mediante IP LAN denegado"/>
 </p>
 
 <p align="center"><em>Evidence 14 · Database Access Verification</em></p>
@@ -788,21 +788,21 @@ El bastionado debe reducir los riesgos sin impedir el funcionamiento legítimo d
 
 | Evidencia | Descripción | Archivo |
 | :---: | :--- | :---: |
-| E01 | Actualización del índice APT | [View Evidence](./evidencias/A24_01-actualizacion-indice-paquetes%281%29.webp) |
-| E02 | Listado de paquetes | [View Evidence](./evidencias/A24_02-auditoria-paquetes-actualizables%281%29.webp) |
-| E03 | Identificación de CVE | [View Evidence](./evidencias/A24_03-identificacion-cve-openssl%281%29.webp) |
-| E04 | Instalación del parche OpenSSL | [View Evidence](./evidencias/A24_04-instalacion-parche-openssl%281%29.webp) |
-| E05 | Verificación de versión | [View Evidence](./evidencias/A24_05-verificacion-version-openssl%281%29.webp) |
-| E06 | Cambio de contraseña | [View Evidence](./evidencias/A24_06-cambio-contrasena-aplicacion-web%281%29.webp) |
-| E07 | Rechazo de credenciales | [View Evidence](./evidencias/A24_07-rechazo-credenciales-predeterminadas%281%29.webp) |
-| E08 | Autenticación correcta | [View Evidence](./evidencias/A24_08-verificacion-autenticacion-web%281%29.webp) |
-| E09 | Verificación de hash y sal | [View Evidence](./evidencias/A24_09-verificacion-hash-salt%281%29.webp) |
-| E10 | Auditoría inicial de puertos | [View Evidence](./evidencias/A24_10-auditoria-inicial-puertos-linux%281%29.webp) |
-| E11 | Eliminación de Telnet | [View Evidence](./evidencias/A24_11-desinstalacion-servicio-telnet%281%29.webp) |
-| E12A | MariaDB antes del bastionado | [View Evidence](./evidencias/A24_12-configuracion-bind-address-mariadbA%281%29.webp) |
-| E12B | MariaDB después del bastionado | [View Evidence](./evidencias/A24_12-configuracion-bind-address-mariadbB%281%29.webp) |
-| E13 | Verificación de escucha local | [View Evidence](./evidencias/A24_13-verificacion-escucha-local-mariadb%281%29.webp) |
-| E14 | Verificación de acceso a MariaDB | [View Evidence](./evidencias/A24_14-verificacion-acceso-local-base-datos%281%29.webp) |
+| E01 | Actualización del índice APT | [View Evidence](./evidencias/A24_01-actualizacion-indice-paquetes.png) |
+| E02 | Listado de paquetes | [View Evidence](./evidencias/A24_02-auditoria-paquetes-actualizables.png) |
+| E03 | Identificación de CVE | [View Evidence](./evidencias/A24_03-identificacion-cve-openssl.png) |
+| E04 | Instalación del parche OpenSSL | [View Evidence](./evidencias/A24_04-instalacion-parche-openssl.png) |
+| E05 | Verificación de versión | [View Evidence](./evidencias/A24_05-verificacion-version-openssl.png) |
+| E06 | Cambio de contraseña | [View Evidence](./evidencias/A24_06-cambio-contrasena-aplicacion-web.png) |
+| E07 | Rechazo de credenciales | [View Evidence](./evidencias/A24_07-rechazo-credenciales-predeterminadas.png) |
+| E08 | Autenticación correcta | [View Evidence](./evidencias/A24_08-verificacion-autenticacion-web.png) |
+| E09 | Verificación de hash y sal | [View Evidence](./evidencias/A24_09-verificacion-hash-salt.png) |
+| E10 | Auditoría inicial de puertos | [View Evidence](./evidencias/A24_10-auditoria-inicial-puertos-linux.png) |
+| E11 | Eliminación de Telnet | [View Evidence](./evidencias/A24_11-desinstalacion-servicio-telnet.png) |
+| E12A | MariaDB antes del bastionado | [View Evidence](./evidencias/A24_12-configuracion-bind-address-mariadbA.png) |
+| E12B | MariaDB después del bastionado | [View Evidence](./evidencias/A24_12-configuracion-bind-address-mariadbB.png) |
+| E13 | Verificación de escucha local | [View Evidence](./evidencias/A24_13-verificacion-escucha-local-mariadb.png) |
+| E14 | Verificación de acceso a MariaDB | [View Evidence](./evidencias/A24_14-verificacion-acceso-local-base-datos.png) |
 
 Se conservan 15 evidencias gráficas correspondientes al alcance realizado en el laboratorio.
 
