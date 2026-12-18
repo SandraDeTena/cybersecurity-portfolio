@@ -218,7 +218,7 @@ ping -c 3 192.168.10.20
 
 <div align="center">
 
-<img src="./evidencias/A23_01-verificacion-conectividad-red.webp" width="850" alt="Configuración de interfaces y verificación de conectividad mediante ping"/>
+<img src="./evidencias/A23_01-verificacion-conectividad-red.png" width="850" alt="Configuración de interfaces y verificación de conectividad mediante ping"/>
 
 *Evidence 01 · Network Connectivity & ICMP*
 
@@ -360,7 +360,7 @@ Permite filtrar las conexiones TCP en escucha pertenecientes al proceso spoolsv.
 
 <div align="center">
 
-<img src="./evidencias/A23-auditoria-puerto-cola-impresion-windows.webp" width="950" alt="Identificación del PID y puerto TCP del servicio de impresión mediante PowerShell"/>
+<img src="./evidencias/A23-auditoria-puerto-cola-impresion-windows.png" width="950" alt="Identificación del PID y puerto TCP del servicio de impresión mediante PowerShell"/>
 
 *Evidence 02 · Windows Service and Listening Port Auditing*
 
@@ -640,7 +640,7 @@ bye
 
 <div align="center">
 
-<img src="./evidencias/A23_02-captura-trafico-conexion-ftp.webp" width="950" alt="Conexión FTP correcta al servidor Debian con Wireshark capturando tráfico"/>
+<img src="./evidencias/A23_02-captura-trafico-conexion-ftp.png" width="950" alt="Conexión FTP correcta al servidor Debian con Wireshark capturando tráfico"/>
 
 *Evidence 04 · FTP Connection and Live Network Capture*
 
@@ -997,10 +997,10 @@ flowchart TD
 
 | Evidencia | Descripción | Archivo |
 |:---:|:---|:---:|
-| E01 | Verificación de interfaces y conectividad | [View Evidence](./evidencias/A23_01-verificacion-conectividad-red.webp) |
-| E02 | Auditoría de Print Spooler mediante PowerShell | [View Evidence](./evidencias/A23-auditoria-puerto-cola-impresion-windows.webp) |
+| E01 | Verificación de interfaces y conectividad | [View Evidence](./evidencias/A23_01-verificacion-conectividad-red.png) |
+| E02 | Auditoría de Print Spooler mediante PowerShell | [View Evidence](./evidencias/A23-auditoria-puerto-cola-impresion-windows.png) |
 | E03 | Escaneo de servicios y versiones con Nmap | [View Evidence](./evidencias/A23-auditoria-nmap-servicios-versiones-v2.png) |
-| E04 | Conexión FTP y captura de tráfico | [View Evidence](./evidencias/A23_02-captura-trafico-conexion-ftp.webp) |
+| E04 | Conexión FTP y captura de tráfico | [View Evidence](./evidencias/A23_02-captura-trafico-conexion-ftp.png) |
 
 Se conservan cuatro evidencias gráficas reales del laboratorio.
 
