@@ -62,7 +62,6 @@ The documented laboratories demonstrate a practical approach to cybersecurity th
 | A23 | [Network Security](./A23-Network-Security/) | Network Security | ✅ Documented |
 | A24 | [Server Hardening](./A24-Server-Hardening/) | System Hardening | ✅ Documented |
 | A25 | [Firewall Hardening](./A25-Firewall-Hardening/) | Network Defence | ✅ Documented |
-| A26 | Case Closure | Final Security Assessment | 🟡 Pending |
 
 ---
 
@@ -343,7 +342,6 @@ flowchart TD
 | A23 | Available | ✅ Published |
 | A24 | Available | ✅ Published |
 | A25 | Available | ✅ Published |
-| A26 | Pending | 🟡 Planned |
 
 The module remains in progress.
 
