@@ -1,4 +1,3 @@
-
 <!-- ====================================================== -->
 <!-- SANDRA DE TENA GÓMEZ | CYBERSECURITY PORTFOLIO           -->
 <!-- Personal Brand · Information Security · Blue Team      -->
@@ -8,56 +7,144 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=220&section=header&text=CYBERSECURITY&fontSize=48&fontColor=F1F5F9&animation=fadeIn&fontAlignY=35&desc=From%20Development%20to%20Defense&descSize=20&descAlignY=58" alt="Cybersecurity Portfolio"/>
 
-# 🛡️ Sandra De Tena Gómez
+<h1>🛡️ Sandra De Tena Gómez</h1>
 
-### Information Security · Cybersecurity · Secure Development
+<h3>Information Security · Cybersecurity · Secure Development</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00B8FF&center=true&vCenter=true&width=600&lines=From+Development+to+Defense;Blue+Team+%7C+GRC+%7C+AppSec;Protect.+Detect.+Respond.+Improve." alt="Cybersecurity professional focus"/>
-
-<br>
-
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-HANDS--ON-00B8FF?style=for-the-badge)
-![BlueTeam](https://img.shields.io/badge/BLUE_TEAM-SECURITY-8B5CF6?style=for-the-badge)
-![GRC](https://img.shields.io/badge/GRC-RISK_MANAGEMENT-FF408D?style=for-the-badge)
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SANDRA_DE_TENA-FF408D?style=for-the-badge)](https://www.linkedin.com/in/sandradetena/)
-[![GitHub](https://img.shields.io/badge/GITHUB-SANDRADETENA-8B5CF6?style=for-the-badge&logo=github)](https://github.com/SandraDeTena)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-FF7139?style=for-the-badge)](https://sandradetena.github.io/Portfolio_Web_Sandra/)
-
----
-
-**PROTECT · DETECT · RESPOND · IMPROVE**
-
-[About Me](#nav-about) ·
-[Security Domains](#nav-domains) ·
-[Training](#nav-training) ·
-[Virtual Lab](#nav-lab)
-
-[Security Labs](#nav-labs) ·
-[Case Studies](#nav-cases) ·
-[Methodology](#nav-methodology) ·
-[TryHackMe](#nav-tryhackme)
-
-[Certifications](#nav-certifications) ·
-[Toolbox](#nav-toolbox) ·
-[Career Focus](#nav-career) ·
-[Branding](#nav-branding)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00B8FF&center=true&vCenter=true&width=650&lines=From+Development+to+Defense;Blue+Team+%7C+GRC+%7C+AppSec;Network+Security+%7C+System+Hardening;Protect.+Detect.+Respond.+Improve." alt="Cybersecurity professional focus"/>
 
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY-HANDS--ON-00B8FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BLUE_TEAM-SECURITY-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GRC-RISK_MANAGEMENT-FF408D?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandradetena/"><img src="https://img.shields.io/badge/LINKEDIN-SANDRA_DE_TENA-FF408D?style=for-the-badge"/></a>
+  <a href="https://github.com/SandraDeTena"><img src="https://img.shields.io/badge/GITHUB-SANDRADETENA-8B5CF6?style=for-the-badge&logo=github"/></a>
+  <a href="https://sandradetena.github.io/Portfolio_Web_Sandra/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-FF7139?style=for-the-badge"/></a>
+</p>
+
+<h3 align="center">PROTECT · DETECT · RESPOND · IMPROVE</h3>
+
 ---
 
-<!-- ====================================================== -->
-<!-- PROFESSIONAL PROFILE                                   -->
-<!-- ====================================================== -->
+## 📑 Navigation
 
-<a name="nav-about"></a>
+| Professional Profile | Technical Portfolio | Professional Development |
+| :---: | :---: | :---: |
+| [About Me](#about-me) | [Featured Laboratories](#featured-cybersecurity-laboratories) | [TryHackMe](#tryhackme) |
+| [Security Domains](#cybersecurity-domains) | [Virtual Lab](#virtual-security-lab) | [Certifications](#certifications-and-training) |
+| [Professional Training](#professional-cybersecurity-training) | [Security Labs Dashboard](#security-labs-dashboard) | [Toolbox](#cybersecurity-toolbox) |
+| [Case Studies](#security-case-studies) | [Methodology](#security-assessment-methodology) | [Career Focus](#professional-career-focus) |
+| [Security Results](#featured-technical-results) | [Repository Structure](#repository-structure) | [Personal Brand](#personal-brand-identity) |
 
-## 👩‍💻 About Me
+---
 
-I am a Frontend Developer with professional experience in enterprise applications and software modernization, currently expanding my career into cybersecurity and information security.
+## Featured Cybersecurity Laboratories
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PUBLISHED_LABS-4-00B8FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/A24_AND_A25_EVIDENCES-80-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TECHNICAL_VALIDATION-EVIDENCE_BASED-FF408D?style=for-the-badge"/>
+</p>
+
+Practical cybersecurity laboratories developed through the IFCT0109 Information Security professional training programme.
+
+### MF0486_3 — System and Endpoint Security
+
+| LAB | Security Project | Status | Documentation |
+| :---: | :---: | :---: | :---: |
+| A20 | Active Directory Security | 🟢 Published | [Explore Lab](./IFCT0109/MF0486_3/A20-Active-Directory/) |
+| A23 | Network Security | 🟢 Published | [Explore Lab](./IFCT0109/MF0486_3/A23-Network-Security/) |
+| A24 | Server Hardening | 🟢 Published | [Explore Lab](./IFCT0109/MF0486_3/A24-Server-Hardening/) |
+| A25 | Firewall Hardening | 🟢 H11 Verified | [Explore Lab](./IFCT0109/MF0486_3/A25-Firewall-Hardening/) |
+
+### A20 — Active Directory Security
+
+![IAM](https://img.shields.io/badge/IAM-ACTIVE_DIRECTORY-FF7139?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-PUBLISHED-10B981?style=flat-square)
+
+- Windows Server administration.
+- Domain services.
+- DNS.
+- Identity and access management.
+- Users and security groups.
+- Organizational units.
+- Access control.
+- PowerShell administration.
+
+[![View A20](https://img.shields.io/badge/EXPLORE_LAB-A20-FF7139?style=for-the-badge&logo=github)](./IFCT0109/MF0486_3/A20-Active-Directory/)
+
+### A23 — Network Security
+
+![Network](https://img.shields.io/badge/NETWORK-SECURITY-FF408D?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-PUBLISHED-10B981?style=flat-square)
+
+- Network service auditing.
+- Port and protocol identification.
+- Network traffic analysis.
+- Wireshark packet inspection.
+- Cleartext communication risks.
+- FTP, Telnet and HTTP analysis.
+- SSH and SFTP encrypted communications.
+- Identification of unnecessary exposure.
+
+[![View A23](https://img.shields.io/badge/EXPLORE_LAB-A23-FF408D?style=for-the-badge&logo=github)](./IFCT0109/MF0486_3/A23-Network-Security/)
+
+### A24 — Server Hardening
+
+![Hardening](https://img.shields.io/badge/SYSTEM-SERVER_HARDENING-8B5CF6?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-PUBLISHED-10B981?style=flat-square)
+![Evidence](https://img.shields.io/badge/EVIDENCES-43-00B8FF?style=flat-square)
+
+- Linux and Windows Server hardening.
+- OpenSSL security updates.
+- CVE identification and remediation.
+- Apache authentication protection.
+- Telnet removal.
+- MariaDB network isolation.
+- SSH access auditing.
+- Microsoft Defender verification.
+- EICAR detection and quarantine.
+- Group Policy configuration.
+- SMB and NTFS access control.
+- Security event auditing.
+- Print Spooler hardening.
+
+[![View A24](https://img.shields.io/badge/EXPLORE_LAB-A24-8B5CF6?style=for-the-badge&logo=github)](./IFCT0109/MF0486_3/A24-Server-Hardening/)
+
+### A25 — Firewall Hardening
+
+![Firewall](https://img.shields.io/badge/NETWORK-FIREWALL_HARDENING-00B8FF?style=for-the-badge)
+![Status](https://img.shields.io/badge/H11-VERIFIED-10B981?style=flat-square)
+![Evidence](https://img.shields.io/badge/EVIDENCES-37-8B5CF6?style=flat-square)
+
+- Linux UFW configuration.
+- Windows Defender Firewall configuration.
+- Default-deny inbound policies.
+- Least privilege network access.
+- Source IP restrictions.
+- SSH hardening.
+- WinRM and ADWS restrictions.
+- Network segmentation design.
+- DMZ and VPN concepts.
+- Zero Trust principles.
+- UFW BLOCK and ALLOW analysis.
+- Windows Firewall DROP analysis.
+- Administrative change auditing.
+- Positive and negative connectivity testing.
+- Final technical verification H11.
+
+[![View A25](https://img.shields.io/badge/EXPLORE_LAB-A25-00B8FF?style=for-the-badge&logo=github)](./IFCT0109/MF0486_3/A25-Firewall-Hardening/)
+
+---
+
+## About Me
+
+I am a Frontend Developer with professional experience in enterprise applications and software modernization, currently expanding my expertise into cybersecurity and information security.
 
 My background in software engineering provides a valuable perspective on application security, system architecture, secure development and vulnerability prevention.
 
@@ -65,838 +152,279 @@ After completing cybersecurity training at Neoland, I am currently pursuing Leve
 
 This repository brings together my practical cybersecurity experience, technical documentation, security methodologies, laboratory results and professional development.
 
-<div align="center">
-
 ### 🧬 My Cybersecurity DNA
 
-<table align="center">
-<tr>
-<th>🛡️ PROTECT</th>
-<th>🔎 DETECT</th>
-<th>⚙️ RESPOND</th>
-<th>📈 IMPROVE</th>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/PREVENTION-FF7139?style=for-the-badge" alt="Prevention"/></td>
-<td align="center"><img src="https://img.shields.io/badge/DETECTION-FF408D?style=for-the-badge" alt="Detection"/></td>
-<td align="center"><img src="https://img.shields.io/badge/REMEDIATION-8B5CF6?style=for-the-badge" alt="Remediation"/></td>
-<td align="center"><img src="https://img.shields.io/badge/VALIDATION-00B8FF?style=for-the-badge" alt="Validation"/></td>
-</tr>
-<tr>
-<td align="center">Access Control</td>
-<td align="center">Log Analysis</td>
-<td align="center">Risk Treatment</td>
-<td align="center">Security Auditing</td>
-</tr>
-<tr>
-<td align="center">System Hardening</td>
-<td align="center">Security Monitoring</td>
-<td align="center">Security Controls</td>
-<td align="center">GAP Analysis</td>
-</tr>
-<tr>
-<td align="center">Data Protection</td>
-<td align="center">Risk Identification</td>
-<td align="center">Recovery</td>
-<td align="center">Continuous Improvement</td>
-</tr>
-</table>
-
-<br>
+| 🛡️ PROTECT | 🔎 DETECT | ⚙️ RESPOND | 📈 IMPROVE |
+| :---: | :---: | :---: | :---: |
+| ![Prevention](https://img.shields.io/badge/PREVENTION-FF7139?style=for-the-badge) | ![Detection](https://img.shields.io/badge/DETECTION-FF408D?style=for-the-badge) | ![Remediation](https://img.shields.io/badge/REMEDIATION-8B5CF6?style=for-the-badge) | ![Validation](https://img.shields.io/badge/VALIDATION-00B8FF?style=for-the-badge) |
+| Access Control | Log Analysis | Risk Treatment | Security Auditing |
+| System Hardening | Security Monitoring | Security Controls | GAP Analysis |
+| Data Protection | Risk Identification | Recovery | Continuous Improvement |
 
 **A security mindset supported by a software engineering background.**
 
-</div>
-
 ---
 
-<!-- ====================================================== -->
-<!-- CYBERSECURITY DOMAINS                                  -->
-<!-- ====================================================== -->
-
-<a name="nav-domains"></a>
-
-## 🎯 Cybersecurity Domains
-
-<div align="center">
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
+## Cybersecurity Domains
 
 ### 🔵 Blue Team
 
 ![Blue Team](https://img.shields.io/badge/SECURITY-DEFENSE-00B8FF?style=for-the-badge)
 
-</div>
-
-- Security monitoring
-- Log analysis
-- Security auditing
-- Threat identification
-- Defensive security
-- Incident response fundamentals
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
+- Security monitoring.
+- Log analysis and event correlation.
+- Threat identification.
+- Security auditing.
+- Defensive security.
+- Incident response fundamentals.
+- Firewall monitoring.
+- Security control validation.
 
 ### 📋 Governance, Risk & Compliance
 
 ![GRC](https://img.shields.io/badge/GRC-RISK_%26_COMPLIANCE-8B5CF6?style=for-the-badge)
 
-</div>
-
-- Risk assessment
-- Asset valuation
-- ISO 27001 and ISO 27002
-- National Security Framework (ENS)
-- GAP analysis
-- Statement of Applicability
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
+- Risk assessment.
+- Asset identification and valuation.
+- ISO 27001 and ISO 27002.
+- National Security Framework — ENS.
+- GAP analysis.
+- Statement of Applicability.
+- Security treatment plans.
+- Residual risk assessment.
 
 ### 🔑 Identity & Access Management
 
 ![IAM](https://img.shields.io/badge/IAM-ACCESS_CONTROL-FF408D?style=for-the-badge)
 
-</div>
-
-- Active Directory
-- Users and groups
-- File permissions
-- Least privilege
-- Authentication
-- Account lifecycle management
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
+- Active Directory.
+- Users and groups.
+- Organizational units.
+- SMB and NTFS permissions.
+- Authentication.
+- Least privilege.
+- Account lifecycle management.
+- Group Policy.
 
 ### 🔐 System & Endpoint Security
 
 ![Hardening](https://img.shields.io/badge/SECURITY-HARDENING-FF7139?style=for-the-badge)
 
-</div>
-
-- Linux security
-- Windows Server security
-- Security configurations
-- Permission management
-- System protection
-- Security control verification
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 💻 Application Security
-
-![AppSec](https://img.shields.io/badge/APPSEC-SECURE_DEVELOPMENT-00B8FF?style=for-the-badge)
-
-</div>
-
-- OWASP
-- Web security
-- Vulnerability awareness
-- Secure development
-- Authentication and authorization
-- Security-oriented software architecture
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 💾 Business Continuity
-
-![Continuity](https://img.shields.io/badge/SECURITY-RESILIENCE-8B5CF6?style=for-the-badge)
-
-</div>
-
-- Business impact assessment
-- Backup strategies
-- Recovery requirements
-- Recovery Time Objective
-- Recovery Point Objective
-- Operational resilience
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
+- Linux security.
+- Windows Server security.
+- Vulnerability remediation.
+- Patch management.
+- Service hardening.
+- Microsoft Defender.
+- System protection.
+- Security control verification.
 
 ### 🌐 Network Security
 
 ![Network](https://img.shields.io/badge/NETWORK-SECURITY-00B8FF?style=for-the-badge)
 
-</div>
+- TCP/IP.
+- Ports and protocols.
+- DNS.
+- Network segmentation.
+- Firewall administration.
+- Network traffic analysis.
+- Access restrictions.
+- Secure communications.
+- VPN and DMZ concepts.
+- Zero Trust fundamentals.
 
-- Network fundamentals
-- Ports and protocols
-- DNS
-- Network segmentation
-- Firewall fundamentals
-- Secure communications
+### 💻 Application Security
 
-</td>
-<td width="50%" valign="top">
+![AppSec](https://img.shields.io/badge/APPSEC-SECURE_DEVELOPMENT-8B5CF6?style=for-the-badge)
 
-<div align="center">
+- OWASP.
+- Web security.
+- Vulnerability awareness.
+- Secure development.
+- Authentication and authorization.
+- Credential protection.
+- Security-oriented software architecture.
+
+### 💾 Business Continuity
+
+![Continuity](https://img.shields.io/badge/SECURITY-RESILIENCE-FF408D?style=for-the-badge)
+
+- Business impact assessment.
+- Backup strategies.
+- Recovery requirements.
+- Recovery Time Objective.
+- Recovery Point Objective.
+- Operational resilience.
 
 ### 🕵️ Open-Source Intelligence
 
-![OSINT](https://img.shields.io/badge/OSINT-INTELLIGENCE-FF408D?style=for-the-badge)
+![OSINT](https://img.shields.io/badge/OSINT-INTELLIGENCE-FF7139?style=for-the-badge)
 
-</div>
+- Public information analysis.
+- Digital footprint.
+- Source validation.
+- Information gathering.
+- Ethical research.
+- Intelligence fundamentals.
 
-- Public information analysis
-- Digital footprint
-- Source validation
-- Information gathering
-- Ethical research
-- Intelligence fundamentals
-
-</td>
-</tr>
-</table>
-
-<br>
-
-*These domains represent my current training, practical development and professional interests.*
-
-</div>
+These domains represent my current training, practical development and professional interests.
 
 ---
 
-<!-- ====================================================== -->
-<!-- PROFESSIONAL TRAINING                                  -->
-<!-- ====================================================== -->
+## Professional Cybersecurity Training
 
-<a name="nav-training"></a>
+<h3 align="center">IFCT0109 — Seguridad Informática</h3>
 
-## 🎓 Professional Cybersecurity Training
-
-<div align="center">
-
-### IFCT0109 — Seguridad Informática
+<p align="center">
+  <img src="https://img.shields.io/badge/TRAINING-IN_PROGRESS-00B8FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PROFESSIONAL_LEVEL-3-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TRAINING_MODULES-5-FF7139?style=for-the-badge"/>
+</p>
 
 **Information Security · Level 3 Professional Training**
 
-![Training](https://img.shields.io/badge/TRAINING-IN_PROGRESS-00B8FF?style=for-the-badge)
-![Level](https://img.shields.io/badge/PROFESSIONAL_LEVEL-3-8B5CF6?style=for-the-badge)
-![Modules](https://img.shields.io/badge/TRAINING_MODULES-5-FF7139?style=for-the-badge)
-
-<br>
-
 ### Training Roadmap
 
-<table align="center">
-<tr>
-<th>Module</th>
-<th>Professional Training</th>
-<th>Status</th>
-</tr>
-<tr>
-<td align="center"><code>MF0486_3</code></td>
-<td>Seguridad en equipos informáticos</td>
-<td align="center"><img src="https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=flat-square" alt="In progress"/></td>
-</tr>
-<tr>
-<td align="center"><code>MF0487_3</code></td>
-<td>Auditoría de seguridad informática</td>
-<td align="center"><img src="https://img.shields.io/badge/UPCOMING-64748B?style=flat-square" alt="Upcoming"/></td>
-</tr>
-<tr>
-<td align="center"><code>MF0488_3</code></td>
-<td>Gestión de incidentes de seguridad informática</td>
-<td align="center"><img src="https://img.shields.io/badge/UPCOMING-64748B?style=flat-square" alt="Upcoming"/></td>
-</tr>
-<tr>
-<td align="center"><code>MF0489_3</code></td>
-<td>Sistemas seguros de acceso y transmisión de datos</td>
-<td align="center"><img src="https://img.shields.io/badge/UPCOMING-64748B?style=flat-square" alt="Upcoming"/></td>
-</tr>
-<tr>
-<td align="center"><code>MF0490_3</code></td>
-<td>Gestión de servicios en el sistema informático</td>
-<td align="center"><img src="https://img.shields.io/badge/UPCOMING-64748B?style=flat-square" alt="Upcoming"/></td>
-</tr>
-</table>
+| Module | Professional Training | Status |
+| :---: | :---: | :---: |
+| [MF0486_3](./IFCT0109/MF0486_3/) | Seguridad en equipos informáticos | 🟠 In Progress |
+| MF0487_3 | Auditoría de seguridad informática | Planned |
+| MF0488_3 | Gestión de incidentes de seguridad informática | Planned |
+| MF0489_3 | Sistemas seguros de acceso y transmisión de datos | Planned |
+| MF0490_3 | Gestión de servicios en el sistema informático | Planned |
 
-<br>
+### Current Learning Focus — MF0486_3
 
-### Current Learning Focus
+| Security Knowledge | Technical Practice |
+| :---: | :---: |
+| CIA Triad | Linux Administration |
+| Risk Assessment | Windows Server Administration |
+| Asset Valuation | Active Directory |
+| Threats and Vulnerabilities | Users and Security Groups |
+| ISO 27001 and ISO 27002 | SMB and NTFS |
+| ENS | Security Event Auditing |
+| GAP Analysis | Network Traffic Analysis |
+| Statement of Applicability | System Hardening |
+| Business Continuity | Firewall Administration |
+| Security Controls | Technical Verification H11 |
 
-![Current](https://img.shields.io/badge/CURRENT_MODULE-MF0486__3-00B8FF?style=for-the-badge)
-
-**Seguridad en equipos informáticos**
-
-<table align="center">
-<tr>
-<th width="50%">📚 Security Knowledge</th>
-<th width="50%">🖥️ Technical Practice</th>
-</tr>
-<tr>
-<td valign="top">
-
-- Information security fundamentals
-- Confidentiality, Integrity and Availability
-- Asset identification and valuation
-- Threats and vulnerabilities
-- Risk assessment
-- Security controls
-- ISO 27001 and ISO 27002
-- ENS
-- GAP analysis
-- Statement of Applicability
-- Business continuity
-
-</td>
-<td valign="top">
-
-- Linux administration
-- Windows Server administration
-- Active Directory
-- Users and groups
-- File permissions
-- Access control
-- PowerShell
-- Bash
-- Security auditing
-- Log analysis
-- Security control verification
-
-</td>
-</tr>
-</table>
-
-<br>
-
-**Combining security theory with practical implementation and technical evidence.**
-
-</div>
+[![Training Repository](https://img.shields.io/badge/EXPLORE_TRAINING-IFCT0109-00B8FF?style=for-the-badge&logo=github)](./IFCT0109/)
 
 ---
 
-<!-- ====================================================== -->
-<!-- VIRTUAL SECURITY LAB                                   -->
-<!-- ====================================================== -->
+## Virtual Security Lab
 
-<a name="nav-lab"></a>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/virtualbox/183A61" width="85" alt="VirtualBox"/>
+</p>
 
-## 🖥️ Virtual Security Lab
+<p align="center">
+  <img src="https://img.shields.io/badge/ORACLE-VIRTUALBOX-00B8FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/VIRTUAL_MACHINES-3-FF7139?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ENVIRONMENT-CONTROLLED_LAB-8B5CF6?style=for-the-badge"/>
+</p>
 
-<div align="center">
-
-### Virtualized Cybersecurity Environment
-
-<img src="https://cdn.simpleicons.org/virtualbox/183A61" width="85" alt="VirtualBox logo"/>
-
-<br>
-
-![VirtualBox](https://img.shields.io/badge/ORACLE-VIRTUALBOX-00B8FF?style=for-the-badge)
-![Machines](https://img.shields.io/badge/VIRTUAL_MACHINES-3-FF7139?style=for-the-badge)
-![Environment](https://img.shields.io/badge/ENVIRONMENT-CONTROLLED_LAB-8B5CF6?style=for-the-badge)
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center" width="33%" valign="top">
-
-### 🐉 Kali Linux
-
-<img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="80" alt="Kali Linux"/>
-
-**V1 — Linux Security**
-
-![Status](https://img.shields.io/badge/ACTIVE-10B981?style=flat-square)
-
-`Bash`
-
-`File Permissions`
-
-`Users & Groups`
-
-`Journalctl`
-
-`Security Auditing`
-
-</td>
-<td align="center" width="33%" valign="top">
-
-### 🪟 Windows Server
-
-<img src="https://skillicons.dev/icons?i=windows" width="80" alt="Windows Server"/>
-
-**Windows Security**
-
-![Status](https://img.shields.io/badge/ACTIVE-10B981?style=flat-square)
-
-`Active Directory`
-
-`PowerShell`
-
-`DNS`
-
-`Identity Management`
-
-`Access Control`
-
-</td>
-<td align="center" width="33%" valign="top">
-
-### 🖥️ Virtual Machine 03
-
-<img src="https://skillicons.dev/icons?i=linux" width="80" alt="Virtual laboratory illustration"/>
-
-**Additional Lab Environment**
-
-![Status](https://img.shields.io/badge/INVENTORY-PENDING-FF7139?style=flat-square)
-
-Technical specifications pending verification.
-
-</td>
-</tr>
-</table>
-
-<br>
+| V1 — Kali Linux | V2 — Debian | V3 — Windows Server |
+| :---: | :---: | :---: |
+| <img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="75" alt="Kali Linux"/> | <img src="https://cdn.simpleicons.org/debian/A81D33" width="75" alt="Debian"/> | <img src="https://skillicons.dev/icons?i=windows" width="75" alt="Windows Server"/> |
+| 192.168.10.100 | 192.168.10.10 | 192.168.10.20 |
+| Security Testing | Application Server | Domain Controller |
+| Nmap | Apache | Active Directory |
+| Wireshark | MariaDB | DNS |
+| Netcat | OpenSSH | PowerShell |
+| Security Auditing | UFW | Windows Firewall |
 
 ### Lab Architecture
 
-![Host](https://img.shields.io/badge/HOST-VIRTUALBOX-8B5CF6?style=for-the-badge)
-
-⬇️
-
-<table align="center">
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/V1-KALI_LINUX-00B8FF?style=for-the-badge" alt="Kali Linux"/></td>
-<td align="center"><img src="https://img.shields.io/badge/VM-WINDOWS_SERVER-00B8FF?style=for-the-badge" alt="Windows Server"/></td>
-<td align="center"><img src="https://img.shields.io/badge/VM-03-64748B?style=for-the-badge" alt="Additional VM"/></td>
-</tr>
-<tr>
-<td align="center">Linux Security</td>
-<td align="center">Identity Security</td>
-<td align="center">Lab Inventory</td>
-</tr>
-</table>
-
-⬇️
-
-![Security](https://img.shields.io/badge/PRACTICAL_SECURITY-LABORATORIES-FF408D?style=for-the-badge)
-
-<br>
-
-![Authorized](https://img.shields.io/badge/AUTHORIZED_ENVIRONMENT-10B981?style=flat-square)
-![Ethical](https://img.shields.io/badge/ETHICAL_SECURITY-00B8FF?style=flat-square)
-
-</div>
+```text
+                    ORACLE VIRTUALBOX
+                           |
+                  Controlled Lab Network
+                    192.168.10.0/24
+                           |
+          +----------------+----------------+
+          |                |                |
+         V1               V2               V3
+      Kali Linux         Debian      Windows Server
+   192.168.10.100   192.168.10.10   192.168.10.20
+          |                |                |
+     Security Tests    srv-fisios       dc-fisios
+     Network Audit     Apache           AD / DNS
+     Traffic Analysis  MariaDB          SMB / NTFS
+     Nmap / Netcat     OpenSSH          GPO / Defender
+                       UFW              Windows Firewall
+```
 
 ### Laboratory Objectives
 
 - Identify insecure configurations.
 - Implement security controls.
-- Apply the principle of least privilege.
-- Analyze system and administrative logs.
+- Apply least privilege.
+- Reduce the attack surface.
+- Analyze network traffic.
+- Audit system and administrative logs.
 - Validate the effectiveness of security measures.
 - Document technical findings and remediation.
-- Develop practical cybersecurity competencies.
+
+All practical security testing is performed within authorized and controlled laboratory environments.
 
 ---
 
-<!-- ====================================================== -->
-<!-- SECURITY LABS                                          -->
-<!-- ====================================================== -->
+## Security Labs Dashboard
 
-<a name="nav-labs"></a>
-
-## 🔬 Security Labs Dashboard
-
-<div align="center">
-
-![Portfolio](https://img.shields.io/badge/SECURITY_LABS-ACTIVE-00B8FF?style=for-the-badge)
+![Labs](https://img.shields.io/badge/SECURITY_LABS-ACTIVE-00B8FF?style=for-the-badge)
 ![Evidence](https://img.shields.io/badge/TECHNICAL_EVIDENCE-BASED-8B5CF6?style=for-the-badge)
-
-<br>
 
 ### Laboratory Status
 
-<table align="center">
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/PLANNED-64748B?style=flat-square" alt="Planned"/></td>
-<td>Scheduled for future development</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=flat-square" alt="In progress"/></td>
-<td>Currently being developed</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/UNDER_REVIEW-FF7139?style=flat-square" alt="Under review"/></td>
-<td>Technical or documentation review</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/VERIFIED-10B981?style=flat-square" alt="Verified"/></td>
-<td>Practical results successfully validated</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/DOCUMENTED-8B5CF6?style=flat-square" alt="Documented"/></td>
-<td>Technical documentation published</td>
-</tr>
-</table>
-
-<br>
+| Status | Meaning |
+| :---: | :---: |
+| 🔘 Planned | Scheduled for future development |
+| 🟠 In Progress | Currently being developed |
+| 🟡 Under Review | Technical or documentation review |
+| 🟢 Verified | Practical results validated |
+| 🟣 Published | Technical documentation available |
 
 ### Security Lab Inventory
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 📊 SEC-001
-
-**Risk Management & Asset Assessment**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- Asset identification
-- CIA Triad
-- Threats and vulnerabilities
-- Risk matrices
-- Risk heat maps
-- Residual risk
-
-<div align="center">
-
-`GRC` `Risk Assessment`
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🐧 SEC-002
-
-**Linux Access Control**
-
-![Status](https://img.shields.io/badge/VERIFIED-10B981?style=for-the-badge)
-
-</div>
-
-- Users and groups
-- File permissions
-- Unauthorized access
-- Permission remediation
-- Least privilege
-- Functional validation
-
-<div align="center">
-
-`Linux` `IAM` `Hardening`
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🔎 SEC-003
-
-**Security Auditing & Log Analysis**
-
-![Status](https://img.shields.io/badge/VERIFIED-10B981?style=for-the-badge)
-
-</div>
-
-- Journalctl
-- Sudo activity
-- Administrative logs
-- Technical evidence
-- Failed command analysis
-- Security control verification
-
-<div align="center">
-
-`Blue Team` `Auditing`
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 📋 SEC-004
-
-**GRC & Security Compliance**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- ISO 27001
-- ISO 27002
-- ENS
-- GAP analysis
-- Statement of Applicability
-- Security treatment plans
-
-<div align="center">
-
-`GRC` `Compliance`
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 💾 SEC-005
-
-**Business Continuity & Recovery**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- Business impact
-- RTO
-- RPO
-- Backup strategies
-- Recovery requirements
-- Backup verification
-
-<div align="center">
-
-`BCP` `DRP` `Backup`
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🪟 SEC-006
-
-**Windows & Active Directory Security**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- Windows Server
-- Active Directory
-- Identity management
-- DNS
-- PowerShell
-- Users and groups
-
-<div align="center">
-
-`Windows` `IAM`
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🌐 SEC-007
-
-**Network Security**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- Network fundamentals
-- Ports and protocols
-- DNS resolution
-- Network services
-- Network protection
-
-<div align="center">
-
-`Networking` `Infrastructure`
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🔐 SEC-008
-
-**System Hardening**
-
-![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-- Insecure configurations
-- Access restrictions
-- Least privilege
-- Security policies
-- System protection
-
-<div align="center">
-
-`Hardening` `Endpoint Security`
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 💻 SEC-009
-
-**Application Security**
-
-![Status](https://img.shields.io/badge/PLANNED-64748B?style=for-the-badge)
-
-</div>
-
-- OWASP
-- Web vulnerabilities
-- Secure development
-- Authentication
-- Application security testing
-
-<div align="center">
-
-`AppSec` `Web Security`
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🕵️ SEC-010
-
-**Open-Source Intelligence**
-
-![Status](https://img.shields.io/badge/PLANNED-64748B?style=for-the-badge)
-
-</div>
-
-- OSINT methodology
-- Public information analysis
-- Source validation
-- Digital footprint
-- Ethical information gathering
-
-<div align="center">
-
-`OSINT` `Intelligence`
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-*Practical validation and published documentation are tracked separately.*
-
-</div>
+| Reference | Security Area | Status |
+| :---: | :---: | :---: |
+| SEC-001 | Risk Management and Asset Assessment | 🟠 In Progress |
+| SEC-002 | Linux Access Control | 🟢 Verified |
+| SEC-003 | Security Auditing and Log Analysis | 🟢 Verified |
+| SEC-004 | GRC and Security Compliance | 🟠 In Progress |
+| SEC-005 | Business Continuity and Recovery | 🟠 In Progress |
+| SEC-006 | Windows and Active Directory Security | 🟣 Published |
+| SEC-007 | Network Security | 🟣 Published |
+| SEC-008 | System Hardening | 🟣 Published |
+| SEC-009 | Application Security | 🔘 Planned |
+| SEC-010 | Open-Source Intelligence | 🔘 Planned |
+| SEC-011 | Firewall Hardening and Security Monitoring | 🟣 Published |
+
+### Laboratory Cross-Reference
+
+| Security Reference | Practical Activity | Documentation |
+| :---: | :---: | :---: |
+| SEC-006 | A20 | [Active Directory](./IFCT0109/MF0486_3/A20-Active-Directory/) |
+| SEC-007 | A23 | [Network Security](./IFCT0109/MF0486_3/A23-Network-Security/) |
+| SEC-008 | A24 | [Server Hardening](./IFCT0109/MF0486_3/A24-Server-Hardening/) |
+| SEC-011 | A25 | [Firewall Hardening](./IFCT0109/MF0486_3/A25-Firewall-Hardening/) |
+
+Practical validation and published documentation are tracked separately.
 
 ---
 
-<!-- ====================================================== -->
-<!-- FEATURED TECHNICAL EVIDENCE                            -->
-<!-- ====================================================== -->
+## Featured Technical Results
 
-## 🛡️ Featured Technical Evidence
+### 🔐 Linux Access Control and Security Auditing
 
-<div align="center">
-
-### Linux Access Control & Security Auditing
-
-![Verified](https://img.shields.io/badge/LAB-VERIFIED-10B981?style=for-the-badge)
-![Linux](https://img.shields.io/badge/ENVIRONMENT-KALI_LINUX-8B5CF6?style=for-the-badge)
-![Documentation](https://img.shields.io/badge/FULL_REPORT-IN_PROGRESS-00B8FF?style=for-the-badge)
-
-</div>
-
-### Security Finding
-
-A simulated confidential file was readable by an unauthorized user because of excessive file permissions.
-
-### Security Remediation
-
-Restrictive permissions were applied and validated through a functional access-control test.
-
-<div align="center">
-
-<table align="center">
-<tr>
-<th>Security Control</th>
-<th>Before</th>
-<th>After</th>
-</tr>
-<tr>
-<td>File permissions</td>
-<td align="center"><code>644</code></td>
-<td align="center"><code>640</code></td>
-</tr>
-<tr>
-<td>Unauthorized read access</td>
-<td align="center"><img src="https://img.shields.io/badge/ALLOWED-EF4444?style=flat-square" alt="Allowed"/></td>
-<td align="center"><img src="https://img.shields.io/badge/DENIED-10B981?style=flat-square" alt="Denied"/></td>
-</tr>
-<tr>
-<td>Access restriction</td>
-<td align="center"><img src="https://img.shields.io/badge/FAILED-EF4444?style=flat-square" alt="Failed"/></td>
-<td align="center"><img src="https://img.shields.io/badge/VALIDATED-10B981?style=flat-square" alt="Validated"/></td>
-</tr>
-<tr>
-<td>Administrative audit trail</td>
-<td align="center">Reviewed</td>
-<td align="center"><img src="https://img.shields.io/badge/VERIFIED-10B981?style=flat-square" alt="Verified"/></td>
-</tr>
-</table>
-
-</div>
-
-### Technical Results
+| Security Control | Before | After |
+| :---: | :---: | :---: |
+| File permissions | 644 | 640 |
+| Unauthorized read access | Allowed | Denied |
+| Functional validation | Failed | Verified |
+| Administrative audit trail | Reviewed | Verified |
 
 ```text
 Initial permissions:   -rw-r--r--
@@ -906,697 +434,486 @@ Unauthorized access:   Permission denied
 Security validation:   Successful for tested user
 ```
 
+An administrative command recorded in a system log does not necessarily prove that a security modification was successful.
+
+Effective validation requires current configuration, administrative logs and functional testing.
+
+### 🔐 Server Hardening — A24
+
+| Control | Initial Condition | Documented Result |
+| :---: | :---: | :---: |
+| OpenSSL | Previous version | Security update applied |
+| Web credentials | Default credentials | Replaced |
+| Telnet | Active | Removed |
+| MariaDB | Network-wide listening | Localhost only |
+| Microsoft Defender | State to verify | Active |
+| EICAR | Detection test pending | Quarantined |
+| Windows Update | Initial inventory | GPO applied |
+| SMB | Everyone Full | Restricted groups |
+| NTFS | Excessive permissions | Restricted access |
+| Security auditing | Configuration to verify | Success and failure logged |
+| Print Spooler | Running | Stopped and disabled |
+
+### 🌐 Firewall Hardening — A25
+
+| Control | Initial Condition | Documented Result |
+| :---: | :---: | :---: |
+| Linux Firewall | Inactive | UFW active |
+| Inbound policy | Unrestricted by UFW | Default deny |
+| SSH access | Excessive permissions | Restricted IP sources |
+| FTP | Open | Removed and filtered |
+| Linux Logging | Initially inactive | BLOCK and ALLOW |
+| WinRM | Broad remote scope | Restricted to technician |
+| ADWS | Any source | Restricted to technician |
+| LDAP and SMB | Services required | TCP connectivity preserved |
+| Windows Firewall | Logging to configure | DROP records verified |
+| H11 | Pending | Technical verification completed |
+
+### Evidence-Based Security
+
+| Laboratory | Published Evidence |
+| :---: | :---: |
+| A24 — Server Hardening | 43 screenshots |
+| A25 — Firewall Hardening | 37 screenshots |
+| **Combined total** | **80 screenshots** |
+
 ### Key Technical Insight
 
-An administrative command recorded in a system log does not necessarily prove that the requested security change was successful.
+Security controls must be tested, not simply assumed to be effective.
 
-The laboratory demonstrated the importance of combining:
+A successful command, an enabled security policy or an installed firewall is only one part of the validation process.
 
+Practical security verification combines:
+
+- Current configuration.
+- Positive connectivity testing.
+- Negative connectivity testing.
 - Administrative audit logs.
-- Current system configuration.
-- Functional security testing.
-- Evidence-based validation.
-
-<div align="center">
-
-**Security controls must be tested, not simply assumed to be effective.**
-
-</div>
+- Network traffic analysis.
+- Evidence-based documentation.
 
 ---
 
-<!-- ====================================================== -->
-<!-- CASE STUDIES                                           -->
-<!-- ====================================================== -->
+## Security Case Studies
 
-<a name="nav-cases"></a>
-
-## 🏥 Featured Security Case Studies
-
-<div align="center">
-
-### CS-001 — Healthcare Security Assessment
+### 🏥 CS-001 — Healthcare Security Assessment
 
 ![CaseStudy](https://img.shields.io/badge/CASE_STUDY-CS--001-8B5CF6?style=for-the-badge)
 ![Status](https://img.shields.io/badge/IN_PROGRESS-00B8FF?style=for-the-badge)
 ![Environment](https://img.shields.io/badge/ENVIRONMENT-SIMULATED-64748B?style=for-the-badge)
 
-<br>
+Integrated information security assessment of Fisios, a simulated healthcare organization.
 
-Integrated information security assessment of a simulated healthcare organization.
+| Assessment Scope | Technical Deliverables |
+| :---: | :---: |
+| Information Asset Inventory | Asset Valuation Matrix |
+| Confidentiality | Risk Assessment Matrix |
+| Integrity | Risk Heat Map |
+| Availability | Residual Risk Matrix |
+| Threats and Vulnerabilities | RTO and RPO Matrix |
+| Risk Assessment | Security Control Matrix |
+| Business Continuity | GAP Analysis |
+| Regulatory Compliance | Statement of Applicability |
+| Security Verification | Technical Evidence |
+| Risk Treatment | Security Treatment Plan |
 
-<table align="center">
-<tr>
-<th width="50%">🔍 Assessment Scope</th>
-<th width="50%">📑 Technical Deliverables</th>
-</tr>
-<tr>
-<td valign="top">
+### Technical Implementation
 
-- Information asset inventory
-- Confidentiality
-- Integrity
-- Availability
-- Threats and vulnerabilities
-- Risk assessment
-- Security controls
-- Business continuity
-- Regulatory compliance
-- Security verification
+| Activity | Scope |
+| :---: | :---: |
+| A20 | Identity and Access Management |
+| A23 | Network Security Assessment |
+| A24 | Linux and Windows Server Hardening |
+| A25 | Firewall Hardening and H11 Verification |
 
-</td>
-<td valign="top">
-
-- Asset valuation matrix
-- Risk assessment matrix
-- Risk heat map
-- Residual risk matrix
-- RTO and RPO matrix
-- Security control matrix
-- GAP analysis
-- Statement of Applicability
-- Security treatment plan
-- Technical evidence
-
-</td>
-</tr>
-</table>
-
-<br>
-
-![GRC](https://img.shields.io/badge/GRC-8B5CF6?style=flat-square)
-![Risk](https://img.shields.io/badge/RISK_MANAGEMENT-FF7139?style=flat-square)
-![BlueTeam](https://img.shields.io/badge/BLUE_TEAM-00B8FF?style=flat-square)
-![IAM](https://img.shields.io/badge/IAM-FF408D?style=flat-square)
-![Compliance](https://img.shields.io/badge/COMPLIANCE-8B5CF6?style=flat-square)
-
-</div>
+All healthcare data used during the laboratory exercises is simulated.
 
 ---
 
-<!-- ====================================================== -->
-<!-- SECURITY ASSESSMENT METHODOLOGY                        -->
-<!-- ====================================================== -->
+## Security Assessment Methodology
 
-<a name="nav-methodology"></a>
+<h3 align="center">Identify · Assess · Protect · Validate · Improve</h3>
 
-## ⚙️ Security Assessment Methodology
-
-<div align="center">
-
-**Identify · Assess · Protect · Validate · Improve**
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/01-IDENTIFY-FF7139?style=for-the-badge" alt="Identify"/></td>
-<td align="center">Identify assets, threats and vulnerabilities</td>
-</tr>
-<tr>
-<td align="center">⬇️</td>
-<td></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/02-ASSESS-FF408D?style=for-the-badge" alt="Assess"/></td>
-<td align="center">Evaluate probability, impact and risk</td>
-</tr>
-<tr>
-<td align="center">⬇️</td>
-<td></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/03-PROTECT-8B5CF6?style=for-the-badge" alt="Protect"/></td>
-<td align="center">Select and implement security controls</td>
-</tr>
-<tr>
-<td align="center">⬇️</td>
-<td></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/04-VALIDATE-00B8FF?style=for-the-badge" alt="Validate"/></td>
-<td align="center">Collect evidence and test effectiveness</td>
-</tr>
-<tr>
-<td align="center">⬇️</td>
-<td></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/05-IMPROVE-10B981?style=for-the-badge" alt="Improve"/></td>
-<td align="center">Document results and improve security</td>
-</tr>
-</table>
-
-<br>
+| Phase | Objective |
+| :---: | :---: |
+| ![Identify](https://img.shields.io/badge/01-IDENTIFY-FF7139?style=for-the-badge) | Identify assets, threats and vulnerabilities |
+| ![Assess](https://img.shields.io/badge/02-ASSESS-FF408D?style=for-the-badge) | Evaluate probability, impact and risk |
+| ![Protect](https://img.shields.io/badge/03-PROTECT-8B5CF6?style=for-the-badge) | Implement security controls |
+| ![Validate](https://img.shields.io/badge/04-VALIDATE-00B8FF?style=for-the-badge) | Collect evidence and test effectiveness |
+| ![Improve](https://img.shields.io/badge/05-IMPROVE-10B981?style=for-the-badge) | Document results and improve security |
 
 ### Documentation Standard
 
-<table align="center">
-<tr>
-<th>Section</th>
-<th>Purpose</th>
-</tr>
-<tr><td>Overview</td><td>Laboratory context and scope</td></tr>
-<tr><td>Objective</td><td>Security goals</td></tr>
-<tr><td>Environment</td><td>Systems and tools</td></tr>
-<tr><td>Findings</td><td>Identified security issues</td></tr>
-<tr><td>Risk Assessment</td><td>Probability, impact and affected assets</td></tr>
-<tr><td>Remediation</td><td>Implemented security controls</td></tr>
-<tr><td>Evidence</td><td>Commands, screenshots and actual results</td></tr>
-<tr><td>Validation</td><td>Security control effectiveness</td></tr>
-<tr><td>Conclusions</td><td>Technical lessons learned</td></tr>
-<tr><td>References</td><td>Supporting technical documentation</td></tr>
-</table>
-
-</div>
+| Section | Purpose |
+| :---: | :---: |
+| Overview | Laboratory context and scope |
+| Objective | Security goals |
+| Environment | Systems and tools |
+| Findings | Identified security issues |
+| Risk Assessment | Probability, impact and affected assets |
+| Remediation | Implemented security controls |
+| Evidence | Commands, screenshots and actual results |
+| Validation | Security control effectiveness |
+| Residual Risk | Outstanding security limitations |
+| Conclusions | Technical lessons learned |
+| References | Supporting technical documentation |
 
 ---
 
-<!-- ====================================================== -->
-<!-- TRYHACKME                                              -->
-<!-- ====================================================== -->
+## Repository Structure
 
-<a name="nav-tryhackme"></a>
+```text
+cybersecurity-portfolio/
+|
++-- README.md
+|
++-- IFCT0109/
+|   |
+|   +-- MF0486_3/
+|       |
+|       +-- A20-Active-Directory/
+|       |   +-- README.md
+|       |   +-- evidencias/
+|       |
+|       +-- A23-Network-Security/
+|       |   +-- README.md
+|       |   +-- evidencias/
+|       |
+|       +-- A24-Server-Hardening/
+|       |   +-- README.md
+|       |   +-- evidencias/
+|       |
+|       +-- A25-Firewall-Hardening/
+|           +-- README.md
+|           +-- evidencias/
+|
++-- evidencias/
+```
 
-## 👾 TryHackMe — Continuous Practical Learning
+### Repository Navigation
 
-<div align="center">
+| Directory | Description |
+| :---: | :---: |
+| [IFCT0109](./IFCT0109/) | Professional Information Security training |
+| [MF0486_3](./IFCT0109/MF0486_3/) | System and endpoint security laboratories |
+| [A20](./IFCT0109/MF0486_3/A20-Active-Directory/) | Active Directory Security |
+| [A23](./IFCT0109/MF0486_3/A23-Network-Security/) | Network Security |
+| [A24](./IFCT0109/MF0486_3/A24-Server-Hardening/) | Server Hardening |
+| [A25](./IFCT0109/MF0486_3/A25-Firewall-Hardening/) | Firewall Hardening |
+| [Evidence](./evidencias/) | Additional technical evidence |
 
-<img src="https://cdn.simpleicons.org/tryhackme/FF408D" width="85" alt="TryHackMe"/>
+### Git Workflow
 
-### DTena90
+![Git](https://img.shields.io/badge/GIT-VERSION_CONTROL-FF7139?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B5CF6?style=for-the-badge&logo=github)
 
-![Status](https://img.shields.io/badge/CYBERSECURITY_JOURNEY-ACTIVE-00B8FF?style=for-the-badge)
-![Learning](https://img.shields.io/badge/LEARNING-HANDS--ON-8B5CF6?style=for-the-badge)
+```text
+main
+  |
+  +-- Feature branch
+          |
+          +-- Technical documentation
+          +-- Evidence upload
+          +-- README validation
+          +-- Pull Request
+          |
+          V
+        Merge
+          |
+         main
+```
 
-<br>
+Each laboratory can be developed in a dedicated branch and integrated through a Pull Request after reviewing its documentation and evidence.
+
+---
+
+## TryHackMe
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/tryhackme/FF408D" width="85" alt="TryHackMe"/>
+</p>
+
+<h3 align="center">DTena90</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY_JOURNEY-ACTIVE-00B8FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LEARNING-HANDS--ON-8B5CF6?style=for-the-badge"/>
+</p>
 
 ### Practical Learning Areas
 
-<table align="center">
-<tr>
-<td align="center">
-
-### 🐧
-
-**Linux**
-
-</td>
-<td align="center">
-
-### 🌐
-
-**Networking**
-
-</td>
-<td align="center">
-
-### 🔵
-
-**Blue Team**
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 🛡️
-
-**Security Fundamentals**
-
-</td>
-<td align="center">
-
-### 💻
-
-**Web Security**
-
-</td>
-<td align="center">
-
-### 🔎
-
-**Security Operations**
-
-</td>
-</tr>
-</table>
-
-<br>
+| 🐧 Linux | 🌐 Networking | 🔵 Blue Team |
+| :---: | :---: | :---: |
+| Security Fundamentals | Web Security | Security Operations |
 
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-LEARNING_PLATFORM-FF408D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
 
-<br>
-
 Hands-on cybersecurity training through interactive laboratories and structured learning paths.
 
-<!-- Add verified personal profile URL here. -->
-<!-- Add verified TryHackMe statistics and badges here. -->
+---
 
-</div>
+## Certifications and Training
+
+![Training](https://img.shields.io/badge/PROFESSIONAL_DEVELOPMENT-ACTIVE-8B5CF6?style=for-the-badge)
+
+| Training | Institution | Status |
+| :---: | :---: | :---: |
+| Cybersecurity Bootcamp — 360 hours | Neoland | 🟢 Completed |
+| Full Stack Development Bootcamp | Neoland | 🟢 Completed |
+| Information Security — IFCT0109 | Level 3 Professional Training | 🟠 In Progress |
+| MF0486_3 | System and Endpoint Security | 🟠 In Progress |
+| Web Application Development — DAW | ILERNA | 🟠 In Progress |
+| Angular Foundation | IITC Academy | 🟢 Completed |
+| Java EE 8 and Spring Boot | FUNDAE | 🟢 Completed |
+| English B1 | Aptis ESOL | 🟢 Accredited |
+| Hands-on Security Learning | TryHackMe | Active |
+
+### Professional Certification Roadmap
+
+| Certification | Area | Status |
+| :---: | :---: | :---: |
+| Microsoft SC-900 | Security, Compliance and Identity | Preparation |
+| Cisco CCST Cybersecurity | Cybersecurity Fundamentals | Objective |
+
+Official certifications are added after successful completion and verification.
+
+Course completion and professional certification are tracked separately.
 
 ---
 
-<!-- ====================================================== -->
-<!-- CERTIFICATIONS AND ACCREDITATIONS                      -->
-<!-- ====================================================== -->
+## Cybersecurity Toolbox
 
-<a name="nav-certifications"></a>
+### 🖥️ Operating Systems and Virtualization
 
-## 🏆 Certifications, Training & Accreditations
-
-<div align="center">
-
-<table align="center">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🛡️ Cybersecurity
-
-**Neoland**
-
-![Status](https://img.shields.io/badge/TRAINING-COMPLETED-10B981?style=for-the-badge)
-
-Completed cybersecurity training.
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 🎓 Information Security
-
-**IFCT0109 · Level 3**
-
-![Status](https://img.shields.io/badge/TRAINING-IN_PROGRESS-00B8FF?style=for-the-badge)
-
-Professional information security training.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🔐 MF0486_3
-
-**Seguridad en equipos informáticos**
-
-![Status](https://img.shields.io/badge/MODULE-IN_PROGRESS-00B8FF?style=for-the-badge)
-
-System and endpoint security.
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 👾 TryHackMe
-
-**Continuous Practical Learning**
-
-![Status](https://img.shields.io/badge/LEARNING-ACTIVE-8B5CF6?style=for-the-badge)
-
-Hands-on cybersecurity training.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-Official certifications and accreditations are added after completion and verification.
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!-- CYBERSECURITY TOOLBOX                                  -->
-<!-- ====================================================== -->
-
-<a name="nav-toolbox"></a>
-
-## 🧰 Cybersecurity Toolbox
-
-<div align="center">
-
-### 🖥️ Operating Systems & Virtualization
-
-<img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="48" alt="Kali Linux"/>
-<img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows"/>
-<img src="https://cdn.simpleicons.org/virtualbox/183A61" width="48" alt="VirtualBox"/>
-
-<br>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="48" alt="Kali Linux"/>
+  <img src="https://cdn.simpleicons.org/debian/A81D33" width="48" alt="Debian"/>
+  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows"/>
+  <img src="https://cdn.simpleicons.org/virtualbox/183A61" width="48" alt="VirtualBox"/>
+</p>
 
 ![Kali](https://img.shields.io/badge/Kali_Linux-367BF0?style=flat-square&logo=kalilinux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-212C42?style=flat-square&logo=linux&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-00B8FF?style=flat-square&logo=virtualbox)
 
-<br>
-
-### ⚡ System Administration & Scripting
-
-<img src="https://skillicons.dev/icons?i=bash,powershell" alt="Bash and PowerShell"/>
-
-<br>
+### ⚡ System Administration
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 ![Journalctl](https://img.shields.io/badge/Journalctl-00B8FF?style=flat-square)
 ![Sudo](https://img.shields.io/badge/Sudo-8B5CF6?style=flat-square)
+![APT](https://img.shields.io/badge/APT-Package_Management-FF7139?style=flat-square)
+![Systemd](https://img.shields.io/badge/Systemd-FF408D?style=flat-square)
 
-<br>
-
-### 🔑 Identity & Access Management
+### 🔑 Identity and Access Management
 
 ![AD](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
 ![IAM](https://img.shields.io/badge/IAM-FF408D?style=for-the-badge)
 
-<br>
+![GPO](https://img.shields.io/badge/Group_Policy-8B5CF6?style=flat-square)
+![SMB](https://img.shields.io/badge/SMB-00B8FF?style=flat-square)
+![NTFS](https://img.shields.io/badge/NTFS-FF7139?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-8B5CF6?style=flat-square)
+![LeastPrivilege](https://img.shields.io/badge/Least_Privilege-FF408D?style=flat-square)
 
-![RBAC](https://img.shields.io/badge/Role_Based_Access_Control-8B5CF6?style=flat-square)
-![Permissions](https://img.shields.io/badge/File_Permissions-00B8FF?style=flat-square)
-![LeastPrivilege](https://img.shields.io/badge/Least_Privilege-FF7139?style=flat-square)
+### 🌐 Networking and Infrastructure
 
-<br>
-
-### 🌐 Networking & Infrastructure
+![Nmap](https://img.shields.io/badge/Nmap-00B8FF?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Netcat](https://img.shields.io/badge/Netcat-8B5CF6?style=for-the-badge)
 
 ![TCPIP](https://img.shields.io/badge/TCP%2FIP-00B8FF?style=flat-square)
 ![DNS](https://img.shields.io/badge/DNS-8B5CF6?style=flat-square)
 ![DHCP](https://img.shields.io/badge/DHCP-FF7139?style=flat-square)
 ![SSH](https://img.shields.io/badge/SSH-10B981?style=flat-square)
 ![HTTP](https://img.shields.io/badge/HTTP%2FHTTPS-00B8FF?style=flat-square)
-![Firewall](https://img.shields.io/badge/Firewall_Fundamentals-FF408D?style=flat-square)
+![LDAP](https://img.shields.io/badge/LDAP-FF408D?style=flat-square)
+![WinRM](https://img.shields.io/badge/WinRM-0078D4?style=flat-square)
+![ADWS](https://img.shields.io/badge/ADWS-8B5CF6?style=flat-square)
 
-<br>
+### 🛡️ Firewall and Endpoint Security
 
-### 🔎 Security Auditing & Analysis
+![UFW](https://img.shields.io/badge/UFW-Linux_Firewall-FF7139?style=for-the-badge)
+![Firewall](https://img.shields.io/badge/Windows-Firewall-0078D4?style=for-the-badge)
+![Defender](https://img.shields.io/badge/Microsoft-Defender-00B8FF?style=for-the-badge)
+
+![DefaultDeny](https://img.shields.io/badge/Default_Deny-8B5CF6?style=flat-square)
+![Logging](https://img.shields.io/badge/Firewall_Logging-FF408D?style=flat-square)
+![Hardening](https://img.shields.io/badge/Service_Hardening-10B981?style=flat-square)
+![ZeroTrust](https://img.shields.io/badge/Zero_Trust-00B8FF?style=flat-square)
+![DMZ](https://img.shields.io/badge/DMZ-FF7139?style=flat-square)
+![VPN](https://img.shields.io/badge/VPN-8B5CF6?style=flat-square)
+
+### 🗄️ Server and Database Security
+
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![OpenSSL](https://img.shields.io/badge/OpenSSL-8B5CF6?style=flat-square)
+![OpenSSH](https://img.shields.io/badge/OpenSSH-00B8FF?style=flat-square)
+
+### 🔎 Security Auditing and Analysis
 
 ![Logs](https://img.shields.io/badge/Log_Analysis-00B8FF?style=for-the-badge)
 ![Audit](https://img.shields.io/badge/Security_Auditing-8B5CF6?style=for-the-badge)
 
-<br>
+![EventViewer](https://img.shields.io/badge/Event_Viewer-0078D4?style=flat-square)
+![Auditpol](https://img.shields.io/badge/Auditpol-FF7139?style=flat-square)
+![UFWBlock](https://img.shields.io/badge/UFW_BLOCK-FF408D?style=flat-square)
+![UFWAllow](https://img.shields.io/badge/UFW_ALLOW-10B981?style=flat-square)
+![FirewallDrop](https://img.shields.io/badge/Firewall_DROP-8B5CF6?style=flat-square)
+![Evidence](https://img.shields.io/badge/Technical_Evidence-00B8FF?style=flat-square)
 
-![Evidence](https://img.shields.io/badge/Technical_Evidence-FF7139?style=flat-square)
-![Validation](https://img.shields.io/badge/Security_Validation-10B981?style=flat-square)
-![Hardening](https://img.shields.io/badge/System_Hardening-00B8FF?style=flat-square)
-
-<br>
-
-### 📋 Security Frameworks & Standards
+### 📋 Security Frameworks and Standards
 
 ![ISO27001](https://img.shields.io/badge/ISO-27001-212C42?style=for-the-badge)
 ![ISO27002](https://img.shields.io/badge/ISO-27002-212C42?style=for-the-badge)
 ![ENS](https://img.shields.io/badge/ENS-SPAIN-8B5CF6?style=for-the-badge)
 ![OWASP](https://img.shields.io/badge/OWASP-00B8FF?style=for-the-badge)
 
-<br>
-
-### 📊 Risk Management & Security Methodologies
+### 📊 Risk Management
 
 ![CIA](https://img.shields.io/badge/CIA_TRIAD-FF408D?style=flat-square)
 ![Risk](https://img.shields.io/badge/RISK_ASSESSMENT-FF7139?style=flat-square)
 ![GAP](https://img.shields.io/badge/GAP_ANALYSIS-8B5CF6?style=flat-square)
 ![SoA](https://img.shields.io/badge/SoA-00B8FF?style=flat-square)
 ![PDCA](https://img.shields.io/badge/PDCA-8B5CF6?style=flat-square)
-
-<br>
-
-![HeatMap](https://img.shields.io/badge/RISK_HEAT_MAPS-FF408D?style=flat-square)
-![Controls](https://img.shields.io/badge/SECURITY_CONTROLS-00B8FF?style=flat-square)
 ![Residual](https://img.shields.io/badge/RESIDUAL_RISK-FF7139?style=flat-square)
 
-<br>
-
-### 💾 Business Continuity & Recovery
+### 💾 Business Continuity and Recovery
 
 ![BCP](https://img.shields.io/badge/BCP-8B5CF6?style=flat-square)
 ![DRP](https://img.shields.io/badge/DRP-00B8FF?style=flat-square)
 ![RTO](https://img.shields.io/badge/RTO-FF7139?style=flat-square)
-![RPO](https://img.shields.io/badge/RPO-FF7139?style=flat-square)
+![RPO](https://img.shields.io/badge/RPO-FF408D?style=flat-square)
 ![Backup](https://img.shields.io/badge/BACKUP_%26_RECOVERY-10B981?style=flat-square)
 
-<br>
+### 💻 Secure Software Development
 
-### 💻 Application Security
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,java,spring,postgres,mysql,docker,git,github" alt="Software development technologies"/>
+</p>
 
-![OWASP](https://img.shields.io/badge/OWASP_TOP_10-00B8FF?style=for-the-badge)
-![AppSec](https://img.shields.io/badge/APPLICATION_SECURITY-8B5CF6?style=for-the-badge)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square)
+![Java](https://img.shields.io/badge/Java-FF7139?style=flat-square)
+![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square)
+![BCrypt](https://img.shields.io/badge/BCrypt-FF408D?style=flat-square)
 
-<br>
-
-![CVE](https://img.shields.io/badge/CVE-FF7139?style=flat-square)
-![Authentication](https://img.shields.io/badge/AUTHENTICATION-FF408D?style=flat-square)
-![Authorization](https://img.shields.io/badge/AUTHORIZATION-8B5CF6?style=flat-square)
-![SecureDevelopment](https://img.shields.io/badge/SECURE_DEVELOPMENT-00B8FF?style=flat-square)
-
-<br>
-
-*Tools, frameworks and methodologies covered through training, practical laboratories and continuous learning.*
-
-</div>
+Tools, frameworks and methodologies covered through professional experience, training, practical laboratories and continuous learning.
 
 ---
 
-<!-- ====================================================== -->
-<!-- PROFESSIONAL CAREER FOCUS                              -->
-<!-- ====================================================== -->
+## Professional Career Focus
 
-<a name="nav-career"></a>
+<h3 align="center">From Development to Defense</h3>
 
-## 🚀 Professional Career Focus
-
-<div align="center">
-
-### From Development to Defense
-
-<br>
-
-<img src="https://img.shields.io/badge/SOFTWARE-DEVELOPMENT-FF7139?style=for-the-badge" alt="Software development"/>
-
-⬇️
-
-<img src="https://img.shields.io/badge/INFORMATION-SECURITY-FF408D?style=for-the-badge" alt="Information security"/>
-
-⬇️
-
-<img src="https://img.shields.io/badge/PRACTICAL-SECURITY_LABS-8B5CF6?style=for-the-badge" alt="Security labs"/>
-
-⬇️
-
-<img src="https://img.shields.io/badge/CYBERSECURITY-PROFESSIONAL_DEVELOPMENT-00B8FF?style=for-the-badge" alt="Professional development"/>
-
-<br>
+| Professional Background | Current Development |
+| :---: | :---: |
+| Software Engineering | Cybersecurity |
+| Frontend Development | Blue Team |
+| Angular Applications | Application Security |
+| Enterprise Software | Information Security |
+| System Architecture | Security Hardening |
+| Development Workflows | Security Auditing |
 
 ### Target Professional Roles
 
-<table align="center">
-<tr>
-<th>Security Domain</th>
-<th>Target Role</th>
-</tr>
-<tr><td>🔵 Blue Team</td><td>SOC Analyst L1</td></tr>
-<tr><td>🛡️ Cybersecurity</td><td>Junior Cybersecurity Analyst</td></tr>
-<tr><td>📋 GRC</td><td>Junior GRC Analyst</td></tr>
-<tr><td>💻 Application Security</td><td>Junior AppSec Analyst</td></tr>
-<tr><td>🔑 Identity Security</td><td>Junior IAM Analyst</td></tr>
-<tr><td>🔎 Security Auditing</td><td>Junior Security Auditor</td></tr>
-</table>
+| Security Domain | Target Role |
+| :---: | :---: |
+| 🔵 Blue Team | SOC Analyst L1 |
+| 🛡️ Cybersecurity | Junior Cybersecurity Analyst |
+| 📋 GRC | Junior GRC Analyst |
+| 💻 Application Security | Junior AppSec Analyst |
+| 🔑 Identity Security | Junior IAM Analyst |
+| 🔎 Security Auditing | Junior Security Auditor |
+| 🌐 Infrastructure Security | Junior Security Engineer |
 
-<br>
-
-![Career](https://img.shields.io/badge/CAREER_FOCUS-CYBERSECURITY-00B8FF?style=for-the-badge)
-![Learning](https://img.shields.io/badge/CONTINUOUS_LEARNING-ACTIVE-8B5CF6?style=for-the-badge)
-
-</div>
+My professional development combines software engineering experience with practical information security training and defensive security competencies.
 
 ---
 
-<!-- ====================================================== -->
-<!-- PERSONAL BRAND IDENTITY                                -->
-<!-- ====================================================== -->
+## Personal Brand Identity
 
-<a name="nav-branding"></a>
+<h3 align="center">Development · Design · Innovation · Security</h3>
 
-## 🎨 Personal Brand Identity
-
-<div align="center">
-
-### Development · Design · Innovation · Security
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center">
-<img src="https://dummyimage.com/100x65/FF7139/FF7139.png" width="100" alt="Development orange"/>
-<br>
-<code>#FF7139</code>
-</td>
-<td align="center">
-<img src="https://dummyimage.com/100x65/FF408D/FF408D.png" width="100" alt="Design pink"/>
-<br>
-<code>#FF408D</code>
-</td>
-<td align="center">
-<img src="https://dummyimage.com/100x65/8B5CF6/8B5CF6.png" width="100" alt="Innovation purple"/>
-<br>
-<code>#8B5CF6</code>
-</td>
-<td align="center">
-<img src="https://dummyimage.com/100x65/00B8FF/00B8FF.png" width="100" alt="Cybersecurity blue"/>
-<br>
-<code>#00B8FF</code>
-</td>
-<td align="center">
-<img src="https://dummyimage.com/100x65/0B1120/0B1120.png" width="100" alt="Midnight"/>
-<br>
-<code>#0B1120</code>
-</td>
-<td align="center">
-<img src="https://dummyimage.com/100x65/F1F5F9/F1F5F9.png" width="100" alt="Ice White"/>
-<br>
-<code>#F1F5F9</code>
-</td>
-</tr>
-<tr>
-<td align="center">Development</td>
-<td align="center">Design</td>
-<td align="center">Innovation</td>
-<td align="center">Security</td>
-<td align="center">Midnight</td>
-<td align="center">Ice White</td>
-</tr>
-</table>
-
-<br>
+| <img src="https://dummyimage.com/100x65/FF7139/FF7139.png" alt="Orange"/> | <img src="https://dummyimage.com/100x65/FF408D/FF408D.png" alt="Pink"/> | <img src="https://dummyimage.com/100x65/8B5CF6/8B5CF6.png" alt="Purple"/> | <img src="https://dummyimage.com/100x65/00B8FF/00B8FF.png" alt="Blue"/> | <img src="https://dummyimage.com/100x65/0B1120/0B1120.png" alt="Midnight"/> | <img src="https://dummyimage.com/100x65/F1F5F9/F1F5F9.png" alt="Ice White"/> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| #FF7139 | #FF408D | #8B5CF6 | #00B8FF | #0B1120 | #F1F5F9 |
+| Development | Design | Innovation | Security | Midnight | Ice White |
 
 ### Color Identity
 
-<table align="center">
-<tr>
-<th>Color</th>
-<th>HEX</th>
-<th>Identity</th>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/FF7139/FF7139.png" alt="Orange"/></td>
-<td align="center"><code>#FF7139</code></td>
-<td>Software Development</td>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/FF408D/FF408D.png" alt="Pink"/></td>
-<td align="center"><code>#FF408D</code></td>
-<td>Creativity & UI/UX</td>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/8B5CF6/8B5CF6.png" alt="Purple"/></td>
-<td align="center"><code>#8B5CF6</code></td>
-<td>Innovation & Technology</td>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/00B8FF/00B8FF.png" alt="Blue"/></td>
-<td align="center"><code>#00B8FF</code></td>
-<td>Cybersecurity & Defense</td>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/0B1120/0B1120.png" alt="Midnight"/></td>
-<td align="center"><code>#0B1120</code></td>
-<td>Primary Background</td>
-</tr>
-<tr>
-<td align="center"><img src="https://dummyimage.com/55x25/F1F5F9/F1F5F9.png" alt="Ice White"/></td>
-<td align="center"><code>#F1F5F9</code></td>
-<td>Typography</td>
-</tr>
-</table>
-
-<br>
+| Color | HEX | Identity |
+| :---: | :---: | :---: |
+| <img src="https://dummyimage.com/55x25/FF7139/FF7139.png" alt="Orange"/> | #FF7139 | Software Development |
+| <img src="https://dummyimage.com/55x25/FF408D/FF408D.png" alt="Pink"/> | #FF408D | Creativity and UI/UX |
+| <img src="https://dummyimage.com/55x25/8B5CF6/8B5CF6.png" alt="Purple"/> | #8B5CF6 | Innovation and Technology |
+| <img src="https://dummyimage.com/55x25/00B8FF/00B8FF.png" alt="Blue"/> | #00B8FF | Cybersecurity and Defense |
+| <img src="https://dummyimage.com/55x25/0B1120/0B1120.png" alt="Midnight"/> | #0B1120 | Primary Background |
+| <img src="https://dummyimage.com/55x25/F1F5F9/F1F5F9.png" alt="White"/> | #F1F5F9 | Typography |
 
 ### Typography System
 
-<table align="center">
-<tr>
-<th>Typography</th>
-<th>Purpose</th>
-</tr>
-<tr>
-<td align="center"><b>Space Grotesk</b></td>
-<td>Headings and visual identity</td>
-</tr>
-<tr>
-<td align="center"><b>Inter</b></td>
-<td>Reports and documentation</td>
-</tr>
-<tr>
-<td align="center"><code>JetBrains Mono</code></td>
-<td>Technical content and commands</td>
-</tr>
-</table>
-
-<br>
+| Typography | Purpose |
+| :---: | :---: |
+| Space Grotesk | Headings and visual identity |
+| Inter | Reports and documentation |
+| JetBrains Mono | Technical content and commands |
 
 **One identity. Multiple disciplines. A shared vision.**
 
 A consistent visual identity across GitHub, LinkedIn, cybersecurity reports, technical diagrams and professional portfolio materials.
 
-</div>
-
 ---
 
-<!-- ====================================================== -->
-<!-- ETHICS AND RESPONSIBLE SECURITY                        -->
-<!-- ====================================================== -->
-
-## ⚖️ Ethical & Responsible Security
+## Ethical and Responsible Security
 
 All practical security activities documented in this repository are conducted in authorized educational environments, controlled laboratories or simulated scenarios.
 
 The portfolio follows responsible security principles, protects confidential information and distinguishes practical training from professional cybersecurity experience.
 
-<div align="center">
-
-![Ethical](https://img.shields.io/badge/ETHICAL_SECURITY-10B981?style=for-the-badge)
-![Privacy](https://img.shields.io/badge/PRIVACY_BY_DESIGN-8B5CF6?style=for-the-badge)
-![Responsible](https://img.shields.io/badge/RESPONSIBLE_LEARNING-00B8FF?style=for-the-badge)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/ETHICAL_SECURITY-10B981?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PRIVACY_BY_DESIGN-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RESPONSIBLE_LEARNING-00B8FF?style=for-the-badge"/>
+</p>
 
 ---
 
-<!-- ====================================================== -->
-<!-- PROFESSIONAL CONTACT                                   -->
-<!-- ====================================================== -->
+## Connect With Me
 
-## 📫 Connect With Me
+<h2 align="center">Sandra De Tena Gómez</h2>
 
-<div align="center">
+<h3 align="center">Software Development & Cybersecurity</h3>
 
-### Sandra De Tena Gómez
+<p align="center">📍 Madrid, Spain</p>
 
-**Software Development & Cybersecurity**
-
-📍 Madrid, Spain
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SANDRA_DE_TENA-FF408D?style=for-the-badge)](https://www.linkedin.com/in/sandradetena/)
-[![GitHub](https://img.shields.io/badge/GITHUB-SANDRADETENA-8B5CF6?style=for-the-badge&logo=github)](https://github.com/SandraDeTena)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-FF7139?style=for-the-badge)](https://sandradetena.github.io/Portfolio_Web_Sandra/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandradetena/"><img src="https://img.shields.io/badge/LINKEDIN-SANDRA_DE_TENA-FF408D?style=for-the-badge"/></a>
+  <a href="https://github.com/SandraDeTena"><img src="https://img.shields.io/badge/GITHUB-SANDRADETENA-8B5CF6?style=for-the-badge&logo=github"/></a>
+  <a href="https://sandradetena.github.io/Portfolio_Web_Sandra/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-FF7139?style=for-the-badge"/></a>
+</p>
 
 ---
 
-### Protecting systems. Understanding risks. Building security.
+<h3 align="center">Protecting systems. Understanding risks. Building security.</h3>
 
-**Confidentiality · Integrity · Availability**
+<p align="center"><b>Confidentiality · Integrity · Availability</b></p>
 
-<br>
+<p align="center">
+  <img src="https://dummyimage.com/45x12/FF7139/FF7139.png" alt="Development"/>
+  <img src="https://dummyimage.com/45x12/FF408D/FF408D.png" alt="Design"/>
+  <img src="https://dummyimage.com/45x12/8B5CF6/8B5CF6.png" alt="Innovation"/>
+  <img src="https://dummyimage.com/45x12/00B8FF/00B8FF.png" alt="Cybersecurity"/>
+</p>
 
-<img src="https://dummyimage.com/45x12/FF7139/FF7139.png" alt="Development"/>
-<img src="https://dummyimage.com/45x12/FF408D/FF408D.png" alt="Design"/>
-<img src="https://dummyimage.com/45x12/8B5CF6/8B5CF6.png" alt="Innovation"/>
-<img src="https://dummyimage.com/45x12/00B8FF/00B8FF.png" alt="Cybersecurity"/>
+<h3 align="center">Learning. Building. Securing.</h3>
 
-### Learning. Building. Securing.
+<p align="center">Last updated: December 22, 2026</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7139,33:FF408D,66:8B5CF6,100:00B8FF&height=120&section=footer" alt="Personal branding footer"/>
-
-</div>
